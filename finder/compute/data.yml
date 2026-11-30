@@ -8,7 +8,6 @@ filter:
       - hpc: "High Performance Computing"
       - other: "other"
     - type: single
-    - description: "/finder/compute/_filter/type.qmd"
   - software:
     - title: "Software"
     - options:
@@ -20,7 +19,6 @@ filter:
       - w: "Windows software"
       - c: "Containers"
     - type: multi
-    - description: "/finder/compute/_filter/software.qmd"
   - hardware:
     - title: "Hardware"
     - options:
@@ -28,15 +26,13 @@ filter:
       - s: "Scalable"
       - data: "Large datasets (> 1TB)"
     - type: multi
-    - description: "/finder/compute/_filter/hardware.qmd"
   - scistor:
     - title: "Connected to SciStor"
     - options:
       - y: "yes"
       - n: "no"
     - type: single
-    - description: "/finder/compute/_filter/scistor.qmd"
-  - res:
+  - resources:
     - title: "Available resources"
     - options: 
       - l: "low"
@@ -44,14 +40,12 @@ filter:
       - h: "high"
       - v: "very high"
     - type: single
-    - description: "/finder/compute/_filter/resources.qmd"
-  - class:
+  - classification:
     - title: "Suitable for sensitive data?"
     - options:
       - y: "yes"
       - n: "no"
     - type: single
-    - description: "/finder/compute/_filter/classification.qmd"
 
 
 

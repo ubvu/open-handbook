@@ -5,8 +5,7 @@ filter:
       - s: "< 1TB"
       - l: "> 1TB"
     - type: single
-    - description: "/finder/storage/_filter/volume.qmd"
-  - class:
+  - classification:
     - title: "Data Classification"
     - options:
       - l: "Low"
@@ -14,7 +13,6 @@ filter:
       - h: "High"
       - vh: "Very High"
     - type: single
-    - description: "/finder/storage/_filter/classification.qmd"
   - share:
     - title: "Data Sharing"
     - options:
@@ -22,8 +20,7 @@ filter:
       - vu: "With VU colleagues"
       - all: "With anyone"
     - type: single
-    - description: "/finder/storage/_filter/sharing.qmd"
-  - feat:
+  - features:
     - title: "Features"
     - options:
         - b: "Basic storage"
@@ -31,7 +28,6 @@ filter:
         - col: "Collaboration tools"
         - acl: "Fine-grained access rights"
     - type: multi
-    - description: "/finder/storage/_filter/features.qmd"
 
 # Tiles in display order; each one is _tiles/<name>.qmd.
 tiles: [yoda, researchdrive, scistor, onedrive, teams, portable, custom]

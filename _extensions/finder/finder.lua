@@ -19,7 +19,7 @@ the file _tiles/<name>.qmd next to the data file:
     title: SciStor
     filter:          # quote the values: YAML reads y/n as true/false
       vol: ["s", "l"]
-      feat: ["b", "hpc"]
+      features: ["b", "hpc"]
     ---
 
     Short text shown on the tile.
@@ -28,10 +28,10 @@ the file _tiles/<name>.qmd next to the data file:
 
     Further text; the popup shows the whole file.
 
-A tile without <!--more--> has no popup. Paths in the data file (the
-filter descriptions) starting with "/" are resolved against the project
-root, other paths against the directory of the page. Folders starting
-with "_" (_tiles/, _filter/) are not rendered as pages by Quarto.
+A tile without <!--more--> has no popup. A filter <key> gets the
+"More information" popup when there is a file _filter/<key>.qmd next to
+the data file. Folders starting with "_" (_tiles/, _filter/) are not
+rendered as pages by Quarto.
 The HTML layout comes from the pandoc templates in templates/ (see
 https://pandoc.org/MANUAL.html#template-syntax). Filtering itself is done
 client side by finder.js.
@@ -128,22 +128,27 @@ local function render_template(dir, name, context)
   return out
 end
 
-local function group_context(g, doc_dir)
+-- Warn about .qmd files in `dir` whose name is not a key of `known`.
+local function warn_unused(dir, known, what)
+  local ok, files = pcall(pandoc.system.list_directory, dir)
+  for _, f in ipairs(ok and files or {}) do
+    local name = f:match("^(.+)%.qmd$")
+    if name and not known[name] then
+      warn(string.format("%s does not match any %s", path.join({ dir, f }), what))
+    end
+  end
+end
+
+local function group_context(g, filter_dir)
   local ctx = {
     key = html_escape(g.key),
     type = html_escape(g.type),
     title = html_escape(g.title),
     options = {},
   }
-  if g.description then
-    local file = resolve(g.description, doc_dir)
-    local desc = read_markdown(file)
-    if desc then
-      ctx.description = slot(desc)
-    else
-      warn("description file not found: " .. file)
-    end
-  end
+  -- The description is optional: _filter/<key>.qmd, if it exists.
+  local desc = read_markdown(path.join({ filter_dir, g.key .. ".qmd" }))
+  if desc then ctx.description = slot(desc) end
   local input_type = g.type == "multi" and "checkbox" or "radio"
   for _, opt in ipairs(g.options) do
     table.insert(ctx.options, {
@@ -242,7 +247,6 @@ function Div(div)
       key = kv.key,
       title = props.title and stringify(props.title) or kv.key,
       type = props.type and stringify(props.type) or "single",
-      description = props.description and stringify(props.description) or nil,
       options = {},
       option_keys = {},
     }
@@ -254,24 +258,22 @@ function Div(div)
     groups_by_key[g.key] = g
   end
 
+  local data_dir = path.directory(data_file)
+
   -- Tiles, in the order of the `tiles` list.
-  local tiles_dir = path.join({ path.directory(data_file), "_tiles" })
+  local tiles_dir = path.join({ data_dir, "_tiles" })
   local tiles, listed = {}, {}
   for _, t in ipairs(data.tiles or {}) do
     local name = stringify(t)
     listed[name] = true
     table.insert(tiles, tile_context(name, tiles_dir, groups_by_key))
   end
-  -- Warn about tile files that are missing from the list.
-  local ok, files = pcall(pandoc.system.list_directory, tiles_dir)
-  for _, f in ipairs(ok and files or {}) do
-    local name = f:match("^(.+)%.qmd$")
-    if name and not listed[name] then
-      warn(string.format("%s is not listed in tiles of %s", path.join({ tiles_dir, f }), data_file))
-    end
-  end
+  warn_unused(tiles_dir, listed, "tile in the tiles list of " .. data_file)
+
+  local filter_dir = path.join({ data_dir, "_filter" })
   local group_ctx = {}
-  for _, g in ipairs(groups) do table.insert(group_ctx, group_context(g, doc_dir)) end
+  for _, g in ipairs(groups) do table.insert(group_ctx, group_context(g, filter_dir)) end
+  warn_unused(filter_dir, groups_by_key, "filter in " .. data_file)
 
   -- Templates live next to this filter, unless the page points elsewhere
   -- with `templates="dir"` (which must contain finder.html, group.html and

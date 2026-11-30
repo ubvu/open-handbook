@@ -2,9 +2,9 @@
 title: SciStor
 filter:
   vol: ["s", "l"]
-  class: ["l", "m", "h"]
+  classification: ["l", "m", "h"]
   share: ["n", "vu"]
-  feat: ["b", "hpc", "acl"]
+  features: ["b", "hpc", "acl"]
 ---
 
 SciStor is basic storage hosted on the VU campus. Access is via a "mount" (drive letter).
