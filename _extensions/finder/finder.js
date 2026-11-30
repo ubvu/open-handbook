@@ -42,21 +42,33 @@
       }
     }
 
-    // Give every tile the height of the tallest tile with its description
-    // closed, so opening one tile only grows that tile.
+    // Give every tile the height of the tallest tile.
     function equalizeHeights() {
-      const opened = Array.from(root.querySelectorAll(".finder-tile details[open]"));
-      opened.forEach((d) => (d.open = false));
       tiles.forEach(({ el }) => (el.style.minHeight = ""));
       const max = Math.max(...tiles.map(({ el }) => el.offsetHeight));
       tiles.forEach(({ el }) => (el.style.minHeight = `${max}px`));
-      opened.forEach((d) => (d.open = true));
     }
+
+    // Popups for filter and tile descriptions. Move them to <body>: the
+    // sticky sidebar and greyed-out tiles create stacking contexts that
+    // would otherwise put a popup underneath its backdrop.
+    root.querySelectorAll(".finder-modal").forEach((m) => document.body.appendChild(m));
 
     equalizeHeights();
     window.addEventListener("load", equalizeHeights);
     window.addEventListener("resize", equalizeHeights);
     if (document.fonts) document.fonts.ready.then(equalizeHeights);
+
+    // Clicking anywhere on a tile opens its description, except on links
+    // and buttons inside the tile, which keep their own behaviour.
+    root.querySelectorAll(".finder-tile[data-modal]").forEach((el) => {
+      el.addEventListener("click", (e) => {
+        if (e.target.closest("a, button, input, label, summary")) return;
+        if (window.getSelection().toString()) return; // user is selecting text
+        const modal = document.querySelector(el.dataset.modal);
+        if (modal && window.bootstrap) bootstrap.Modal.getOrCreateInstance(modal).show();
+      });
+    });
 
     form.addEventListener("change", update);
     // The reset event fires before the inputs are cleared.

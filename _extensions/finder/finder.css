@@ -19,13 +19,10 @@
 }
 
 .finder-info {
+  display: block;
   margin: -0.2rem 0 0.4rem;
   font-size: 0.875rem;
-}
-
-.finder-info summary {
-  cursor: pointer;
-  color: var(--bs-link-color, #0077b3);
+  text-decoration: none;
 }
 
 .finder-count {
@@ -34,8 +31,7 @@
   margin-bottom: 0.75rem;
 }
 
-/* finder.js gives all tiles the (closed) height of the tallest one;
-   an opened tile grows on its own without stretching its neighbours. */
+/* finder.js gives all tiles the height of the tallest one. */
 .finder-tiles {
   align-items: start;
 }
@@ -43,6 +39,17 @@
 .finder-tile {
   margin: 0;
   transition: opacity 0.2s ease, filter 0.2s ease;
+}
+
+.finder-tile.finder-clickable {
+  cursor: pointer;
+  transition: opacity 0.2s ease, filter 0.2s ease, background-color 0.15s ease,
+    border-color 0.15s ease;
+}
+
+.finder-tile.finder-clickable:hover {
+  background-color: color-mix(in srgb, var(--bs-link-color, #0077b3) 8%, var(--bs-card-bg, #fff));
+  border-color: var(--bs-link-color, #0077b3);
 }
 
 .finder-tile .card-title {
@@ -77,17 +84,12 @@
   flex-shrink: 0;
 }
 
-.finder-description summary {
-  cursor: pointer;
-  color: var(--bs-link-color, #0077b3);
-  text-decoration: underline;
-  margin-bottom: 0.5rem;
+.finder-description {
+  display: inline-block;
+  margin-top: 0.25rem;
+  vertical-align: baseline;
 }
 
-.finder-description[open] summary {
-  margin-bottom: 0.75rem;
-}
-
-.finder-tile.finder-nomatch .finder-description summary {
+.finder-tile.finder-nomatch .finder-description {
   color: inherit;
 }
