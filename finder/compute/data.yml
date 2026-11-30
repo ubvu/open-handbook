@@ -8,7 +8,7 @@ filter:
       - hpc: "High Performance Computing"
       - other: "other"
     - type: single
-    - description: "/finder/compute/filter/type.qmd"
+    - description: "/finder/compute/_filter/type.qmd"
   - software:
     - title: "Software"
     - options:
@@ -20,7 +20,7 @@ filter:
       - w: "Windows software"
       - c: "Containers"
     - type: multi
-    - description: "/finder/compute/filter/software.qmd"
+    - description: "/finder/compute/_filter/software.qmd"
   - hardware:
     - title: "Hardware"
     - options:
@@ -28,14 +28,14 @@ filter:
       - s: "Scalable"
       - data: "Large datasets (> 1TB)"
     - type: multi
-    - description: "/finder/compute/filter/hardware.qmd"
+    - description: "/finder/compute/_filter/hardware.qmd"
   - scistor:
     - title: "Connected to SciStor"
     - options:
       - y: "yes"
       - n: "no"
     - type: single
-    - description: "/finder/compute/filter/scistor.qmd"
+    - description: "/finder/compute/_filter/scistor.qmd"
   - res:
     - title: "Available resources"
     - options: 
@@ -44,19 +44,19 @@ filter:
       - h: "high"
       - v: "very high"
     - type: single
-    - description: "/finder/compute/filter/resources.qmd"
+    - description: "/finder/compute/_filter/resources.qmd"
   - class:
     - title: "Suitable for sensitive data?"
     - options:
       - y: "yes"
       - n: "no"
     - type: single
-    - description: "/finder/compute/filter/classification.qmd"
+    - description: "/finder/compute/_filter/classification.qmd"
 
 
 tiles:
   - pc:
-    - contents: "/finder/compute/pc.qmd"
+    - contents: "/finder/compute/_tiles/pc.qmd"
     - filter:
       - type: ["pc"]
       - software: ["d","g","cli","i","w"]
@@ -65,7 +65,7 @@ tiles:
       - res: ["l"]
       - class: ["n","y"]
   - scicloud:
-    - contents: "/finder/compute/scicloud.qmd"
+    - contents: "/finder/compute/_tiles/scicloud.qmd"
     - filter:
       - type: ["vd","vs"]
       - software: ["d","g","cli","i","h","w","c"]
@@ -74,7 +74,7 @@ tiles:
       - res: ["l","m"]
       - class: ["n","y"]
   - researchcloud:
-    - contents: "/finder/compute/researchcloud.qmd"
+    - contents: "/finder/compute/_tiles/researchcloud.qmd"
     - filter:
       - type: ["vd","vs"]
       - software: ["d","g","cli","i","h","w","c"]
@@ -83,7 +83,7 @@ tiles:
       - res: ["l","m"]
       - class: ["n","y"]
   - ada:
-    - contents: "/finder/compute/ada.qmd"
+    - contents: "/finder/compute/_tiles/ada.qmd"
     - filter:
       - type: ["hpc"]
       - software: ["g","cli","i","c"]
@@ -92,7 +92,7 @@ tiles:
       - res: ["l","m","h"]
       - class: ["n"]
   - snellius:
-    - contents: "/finder/compute/snellius.qmd"
+    - contents: "/finder/compute/_tiles/snellius.qmd"
     - filter:
       - type: ["hpc"]
       - software: ["cli","i","c"]
@@ -101,7 +101,7 @@ tiles:
       - res: ["l","m","h","v"]
       - class: ["n"]
   - avd:
-    - contents: "/finder/compute/avd.qmd"
+    - contents: "/finder/compute/_tiles/avd.qmd"
     - filter:
       - type: ["vd"]
       - software: ["d","g","cli","w"]
@@ -110,7 +110,7 @@ tiles:
       - res: ["l"]
       - class: ["n","y"]
   - computehub:
-    - contents: "/finder/compute/computehub.qmd"
+    - contents: "/finder/compute/_tiles/computehub.qmd"
     - filter:
       - type: ["hpc"]
       - software: ["cli","i","c"]

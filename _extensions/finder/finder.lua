@@ -14,6 +14,8 @@ Usage in a .qmd page:
 The data file defines `filter` (the filter groups shown on the left) and
 `tiles` (shown on the right). Paths starting with "/" are resolved
 against the project root, other paths against the directory of the page.
+Keep the tile and description .qmd files in folders whose names start with
+"_" (e.g. _tiles/ and _filter/) so Quarto does not render them as pages.
 The HTML layout comes from the pandoc templates in templates/ (see
 https://pandoc.org/MANUAL.html#template-syntax). Filtering itself is done
 client side by finder.js.

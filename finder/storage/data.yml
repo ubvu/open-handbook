@@ -5,7 +5,7 @@ filter:
       - s: "< 1TB"
       - l: "> 1TB"
     - type: single
-    - description: "/finder/storage/filter/volume.qmd"
+    - description: "/finder/storage/_filter/volume.qmd"
   - class:
     - title: "Data Classification"
     - options:
@@ -14,7 +14,7 @@ filter:
       - h: "High"
       - vh: "Very High"
     - type: single
-    - description: "/finder/storage/filter/classification.qmd"
+    - description: "/finder/storage/_filter/classification.qmd"
   - share:
     - title: "Data Sharing"
     - options:
@@ -22,7 +22,7 @@ filter:
       - vu: "With VU colleagues"
       - all: "With anyone"
     - type: single
-    - description: "/finder/storage/filter/sharing.qmd"
+    - description: "/finder/storage/_filter/sharing.qmd"
   - feat:
     - title: "Features"
     - options:
@@ -31,52 +31,52 @@ filter:
         - col: "Collaboration tools"
         - acl: "Fine-grained access rights"
     - type: multi
-    - description: "/finder/storage/filter/features.qmd"
+    - description: "/finder/storage/_filter/features.qmd"
 tiles:
   - 1:
-    - contents: "/finder/storage/yoda.qmd"
+    - contents: "/finder/storage/_tiles/yoda.qmd"
     - filter:
       - vol: ["s","l"]
       - class: ["l","m","h"]
       - share: ["n","vu","all"]
       - feat: ["b"]
   - 2:
-    - contents: "/finder/storage/researchdrive.qmd"
+    - contents: "/finder/storage/_tiles/researchdrive.qmd"
     - filter:
       - vol: ["s","l"]
       - class: ["l","m","h"]
       - share: ["n","vu","all"]
       - feat: ["b","col","acl"]
   - 3:
-    - contents: "/finder/storage/scistor.qmd"
+    - contents: "/finder/storage/_tiles/scistor.qmd"
     - filter:
       - vol: ["s","l"]
       - class: ["l","m","h"]
       - share: ["n","vu"]
       - feat: ["b","hpc","acl"]
   - 4:
-    - contents: "/finder/storage/onedrive.qmd"
+    - contents: "/finder/storage/_tiles/onedrive.qmd"
     - filter:
       - vol: ["s"]
       - class: ["l","m"]
       - share: ["n","vu","all"]
       - feat: ["b","col"]
   - 5:
-    - contents: "/finder/storage/teams.qmd"
+    - contents: "/finder/storage/_tiles/teams.qmd"
     - filter:
       - vol: ["s"]
       - class: ["l","m"]
       - share: ["n","vu","all"]
       - feat: ["b","col"]
   - 6:
-    - contents: "/finder/storage/portable.qmd"
+    - contents: "/finder/storage/_tiles/portable.qmd"
     - filter:
       - vol: ["s","l"]
       - class: ["l","m","h"]
       - share: ["n"]
       - feat: ["b"]
   - 7:
-    - contents: "/finder/storage/custom.qmd"
+    - contents: "/finder/storage/_tiles/custom.qmd"
     - filter:
       - vol: ["s","l"]
       - class: ["l","m","h","vh"]
