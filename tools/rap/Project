@@ -3,6 +3,36 @@ title: Project
 categories:
 ---
 
+This part of the documentation is primarily for researchers.
+
+## Homepage researcher
+
+This is your homepage in RAP. It lists your projects and support tickets.
+
+![Homepage](/public/tools/rap/10_rap_doc_homepage.png)
+
+### Project
+
+You can start a new research project by clicking on the button `New Project`. 
+
+![New project](/public/tools/rap/1_rap_startpage_create_project_button.png)
+
+You can also continue with an existing project by clicking on the project in the result list.
+
+![Existing project](/public/tools/rap/11_rap_doc_extising_project.png)
+
+### Notifications
+
+You can see and open notifications you have received.
+
+![Notifications](/public/tools/rap/12_rap_doc_notifications.png)
+
+### Account
+
+You can add a profile picture and display name.
+
+![My profile](/public/tools/rap/13_rap_doc_profile.png)
+
 ## Project information
 The first step is to setup your project. Provide project information, contact details and information about partners. This step is important because this information will be used to setup your project journey. After saving this information you can continue with your project journey. 
 
@@ -52,7 +82,7 @@ At the right you see `Start with the DMP`.
 ### Import existing DMP
 If you have an existing DMP in DMPonline, you can import your extisting DMP in RAP. 
 
-N.B. the result depents on the template and its version used in DMPonline.
+N.B. the result depents on the template and its version in DMPonline.
 
 ![Import existing DMP](/public/tools/rap/19_rap_doc_import_existing_dmp.png)
 
@@ -95,7 +125,7 @@ A major version is created after you submit a DMP.
 
 ![Major version](/public/tools/rap/34_rap_doc_version_history_major.png)
 
-### Status
+### Workflow status
 When you are working on the DMP there are several Activities that need to be completed. You can see your progress in the navigation pane.
 
 ![Your progress](/public/tools/rap/29_rap_doc_status.png)
@@ -124,6 +154,48 @@ During review the Activities are in `Read-only` mode.
 
 When you want to make changes to a completed DMP, you will need to `Reopen` the Form.
 
+### Review comments
+In the case of a document that is reviewed but needs adjustments you will receive a notification that review is done but several changes are needed. 
+
+![Notification review completed](/public/tools/rap/52_rap_doc_project_notification_2.png)
+
+After opening the project in RAP you will see where review comments are left by the support staff. You can now start improving your answers. 
+
+![Review comments](/public/tools/rap/53_rap_doc_project_comments.png)
+
+When you are finished with improving your document, you can submit it for review again. 
+
+### Ethics
+It depents on your Faculty or School and on your answers within the project information and the DMP if your project journey also includes an Ethics Form. 
+
+The Ethics Form works in the same way as the DMP.
+
+### Tasks
+The support staff of your Faculty or School can also add ad hoc activities to your project journey.
+
+These are shown in your project journey as `Tasks`.
+
+They may be used when a researcher needs to:
+
+- Confirm an additional agreement or action.
+- Provide a document that was not part of the original Journey.
+- Request a ServiceNow service.
+- Complete a follow-up action resulting from a support conversation.
+- Supply additional information required for review.
+- Address a project-specific requirement.
+
+Tasks work in the same way as standard activities.
+
+![Tasks overview](/public/tools/rap/35_rap_doc_tasks.png)
+
+![Task selected](/public/tools/rap/36_rap_doc_task.png)
+
+### Documents
+Here you can view the project files uploaded through project activities and generated document versions.
+
+You can download or view the files in context of the project journey.
+
+![Project files](/public/tools/rap/37_rap_doc_document.png)
 
 
 
