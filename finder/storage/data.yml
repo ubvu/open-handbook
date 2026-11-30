@@ -33,49 +33,49 @@ filter:
     - type: multi
     - description: "/finder/storage/_filter/features.qmd"
 tiles:
-  - 1:
+  - yoda:
     - contents: "/finder/storage/_tiles/yoda.qmd"
     - filter:
       - vol: ["s","l"]
       - class: ["l","m","h"]
       - share: ["n","vu","all"]
       - feat: ["b"]
-  - 2:
+  - rd:
     - contents: "/finder/storage/_tiles/researchdrive.qmd"
     - filter:
       - vol: ["s","l"]
       - class: ["l","m","h"]
       - share: ["n","vu","all"]
       - feat: ["b","col","acl"]
-  - 3:
+  - scistor:
     - contents: "/finder/storage/_tiles/scistor.qmd"
     - filter:
       - vol: ["s","l"]
       - class: ["l","m","h"]
       - share: ["n","vu"]
       - feat: ["b","hpc","acl"]
-  - 4:
+  - onedrive:
     - contents: "/finder/storage/_tiles/onedrive.qmd"
     - filter:
       - vol: ["s"]
       - class: ["l","m"]
       - share: ["n","vu","all"]
       - feat: ["b","col"]
-  - 5:
+  - teams:
     - contents: "/finder/storage/_tiles/teams.qmd"
     - filter:
       - vol: ["s"]
       - class: ["l","m"]
       - share: ["n","vu","all"]
       - feat: ["b","col"]
-  - 6:
+  - port:
     - contents: "/finder/storage/_tiles/portable.qmd"
     - filter:
       - vol: ["s","l"]
       - class: ["l","m","h"]
       - share: ["n"]
       - feat: ["b"]
-  - 7:
+  - custom:
     - contents: "/finder/storage/_tiles/custom.qmd"
     - filter:
       - vol: ["s","l"]
