@@ -11,6 +11,9 @@ Usage in a .qmd page:
     ::: {.finder data="data.yml"}
     :::
 
+Other classes on the div are kept, e.g. `.column-page` or
+`.column-screen-inset` to make the finder wider than the text.
+
 The data file defines `filter` (the filter groups shown on the left) and
 `tiles` (the tiles on the right, in display order). Each tile <name> is
 the file _tiles/<name>.qmd next to the data file:
@@ -97,9 +100,11 @@ end
 -- Content blocks (tile bodies, filter descriptions) stay pandoc AST so that
 -- Quarto still processes them. The templates get a marker for each, which is
 -- swapped for the real blocks after rendering.
+-- Each slot is wrapped in a Div: Pandoc turns a heading and what follows it
+-- into a <section>, which must not run across the template's HTML.
 local slots = {}
 local function slot(blocks)
-  table.insert(slots, blocks)
+  table.insert(slots, pandoc.Div(blocks, { class = "finder-content" }))
   return string.format("<!--finder-slot-%d-->", #slots)
 end
 
@@ -121,7 +126,7 @@ local function render_template(dir, name, context)
     local s, e, n = html:find("<!%-%-finder%-slot%-(%d+)%-%->", pos)
     if not s then break end
     add_raw(html:sub(pos, s - 1))
-    for _, b in ipairs(slots[tonumber(n)]) do table.insert(out, b) end
+    table.insert(out, slots[tonumber(n)])
     pos = e + 1
   end
   add_raw(html:sub(pos))
@@ -282,12 +287,17 @@ function Div(div)
     and resolve(div.attributes["templates"], doc_dir)
     or path.join({ path.directory(PANDOC_SCRIPT_FILE), "templates" })
 
-  -- Keep any content written inside the div above the finder.
-  local out = {}
-  for _, b in ipairs(div.content) do table.insert(out, b) end
+  -- Keep the div itself, with any content written inside it above the
+  -- finder, so that other classes on it still apply; e.g. Quarto's
+  -- `.column-page` to make the finder wider than the text column. The
+  -- `finder` class moves to the rendered finder inside it.
   for _, b in ipairs(render_template(template_dir, "finder.html",
       { groups = group_ctx, tiles = tiles })) do
-    table.insert(out, b)
+    div.content:insert(b)
   end
-  return out
+  div.classes = div.classes:filter(function(c) return c ~= "finder" end)
+  div.classes:insert("finder-container")
+  div.attributes["data"] = nil
+  div.attributes["templates"] = nil
+  return div
 end
