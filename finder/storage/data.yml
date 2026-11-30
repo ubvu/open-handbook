@@ -1,5 +1,5 @@
 filter:
-  - vol:
+  - volume:
     - title: "Data Volume"
     - options:
       - s: "< 1TB"
@@ -13,7 +13,7 @@ filter:
       - h: "High"
       - vh: "Very High"
     - type: single
-  - share:
+  - sharing:
     - title: "Data Sharing"
     - options:
       - n: "Not needed"

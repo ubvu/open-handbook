@@ -18,7 +18,7 @@ the file _tiles/<name>.qmd next to the data file:
     ---
     title: SciStor
     filter:          # quote the values: YAML reads y/n as true/false
-      vol: ["s", "l"]
+      volume: ["s", "l"]
       features: ["b", "hpc"]
     ---
 
@@ -51,8 +51,8 @@ end
 local function raw(s) return pandoc.RawBlock("html", s) end
 
 -- The data model uses lists of single-key maps to keep order:
---   - vol: [...]
---   - class: [...]
+--   - volume: [...]
+--   - classification: [...]
 -- Return them as an ordered list of {key=..., value=...}.
 local function ordered(list)
   local out = {}
