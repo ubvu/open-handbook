@@ -49,10 +49,48 @@
       tiles.forEach(({ el }) => (el.style.minHeight = `${max}px`));
     }
 
+    // Coming from the site search (?q=...), Quarto has already wrapped the
+    // matches in <mark>. Matches inside a closed popup are invisible, so
+    // flag the tile or filter that holds them, and the link that opens the
+    // popup. This must run before the popups are moved out of the finder.
+    const hits = [];
+    root.querySelectorAll(".finder-tile, .finder-group").forEach((el) => {
+      if (!el.querySelector("mark")) return;
+      el.classList.add("finder-search-match");
+      hits.push(el);
+      el.querySelectorAll("[data-bs-target]").forEach((link) => {
+        const modal = el.querySelector(link.dataset.bsTarget);
+        if (modal && modal.querySelector("mark")) link.classList.add("finder-search-match");
+      });
+    });
+    const modals = Array.from(root.querySelectorAll(".finder-modal"));
+    if (hits.length) {
+      // Quarto scrolls to the first <mark> on pageshow, which fails when it
+      // sits in a hidden popup; scroll to the first flagged element after it.
+      window.addEventListener("pageshow", () =>
+        requestAnimationFrame(() => requestAnimationFrame(() =>
+          hits[0].scrollIntoView({ behavior: "smooth", block: "center" }))),
+        { once: true });
+      // Quarto removes its marks from <main> when the search text changes;
+      // do the same for the popups (moved out of <main>) and the flags.
+      const search = document.getElementById("quarto-search");
+      if (search) {
+        search.addEventListener("input", () => {
+          modals.forEach((m) => m.querySelectorAll("mark").forEach((mark) => {
+            const parent = mark.parentNode;
+            mark.replaceWith(...mark.childNodes);
+            parent.normalize();
+          }));
+          root.querySelectorAll(".finder-search-match")
+            .forEach((el) => el.classList.remove("finder-search-match"));
+        }, { once: true });
+      }
+    }
+
     // Popups for filter and tile descriptions. Move them to <body>: the
     // sticky sidebar and greyed-out tiles create stacking contexts that
     // would otherwise put a popup underneath its backdrop.
-    root.querySelectorAll(".finder-modal").forEach((m) => document.body.appendChild(m));
+    modals.forEach((m) => document.body.appendChild(m));
 
     equalizeHeights();
     window.addEventListener("load", equalizeHeights);
