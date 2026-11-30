@@ -15,72 +15,11 @@ This pages aims to give an overview of the compute environments available for VU
 - Running (licensed) server applications
 - Visualisation
 
-## Technical considerations for choosing an environment
-The amount of data you need to work with
-
-: Working with a large amount of data means a fast and large storage system must be available to the environment.
-
-Processing time
-
-: Besides the amount of data, other factors can affect the time it takes for your tasks to run. A more performant system will speed up processing. If the task takes more than a workday you must ensure it can keep running.
-
-Your coding skills
-
-: Are you able to develop scripts to automate your analysis workflow or even to optimise those scripts?
-
-Software requirements
-
-: Can the software be installed on the Operating System (OS) you use? Does your workflow depend on specific software with a GUI (Graphical User Interface)? If your favorite software is not available, are there altenatives? If you have written your own software, can all its dependencies be installed on the environment?
-
-::: {#tip-containers .callout-tip title="OS-level virtualization: Containers"}
-To avoid conflicting requirements for different pieces of software, running the software in a [container](https://en.wikipedia.org/wiki/OS-level_virtualization) might be a solution. This way the application can run inside its own OS with any software dependencies. This approach has a number of advantages:
-
-- Easier to spin up multiple instances of an application
-- Platform-independent; easy to develop on your laptop and then deploy somewhere else
-- More reproducible; your Docker and compose files document your setup and make it easier for others to setup the exact same environment
-- Can use software dependencies that cannot be directly installed on the system
-- Things don't break as easily on OS updates
-
-Popular open source platforms are [Docker](https://www.docker.com/) and [Podman](https://podman.io/). If you are starting out with containers, IT for Research suggests learning Podman.
-
-You can run containers on [SciCloud](/tools/scicloud/index.qmd), [SURF Research Cloud](https://servicedesk.surf.nl/wiki/spaces/WIKI/pages/74225031/Creating+a+Docker+Compose+catalog+item), [OpenShift](#openshift) and [ADA](/tools/ada/software.qmd#apptainer-containers).
-:::
-
-GPUs
-
-: Some tasks run a lot faster on systems with a GPU (Graphical Processing Unit), such as using and training Large Language Models (LLMs).
-
-(Privacy-)sensitive data
-
-: Not all environments are suitable for sensitive data and in some cases extra measures need to be taken to make the environment suitable.
-
-Availability
-
-: Does the software need to keep running 24/7? Does the software (such as a web app) need to be accessible over the internet?
-
-Data transfer
-
-: If the storage facility your data is on is not connected directly to the environment, you will need to copy the data first.
-
-## Other considerations
-
-Learning curve
-
-: A different environment and toolset might be more efficient for your workflow, but mastering new skills takes time.
-
-Reproducibility
-
-: Can a future researcher recreate the exact same environment?
-
-Maintenance
-
-: Is there help available to fix problems with your software or do you have sufficient knowledge yourself? What other maintenance do you need to do on the environment? Are you using a script for a one-off task such as analysing a text document or do you need a web environment which has to run for years?
-
 ## Compute platform finder
 
 This tool can help you to find the appropriate VU compute solution.
 
-The options presented below are all supported by the VU.
+The options presented below are all available to VU researchers and in most cases students.
 
 Please note that this tool is only a tool and not an oracle. Feel free to contact [IT for Research](/topics/itvo.qmd#contact) if you have any questions or requests.
 
