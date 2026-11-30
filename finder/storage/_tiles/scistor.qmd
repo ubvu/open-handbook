@@ -1,10 +1,15 @@
 ---
 title: SciStor
+filter:
+  vol: ["s", "l"]
+  class: ["l", "m", "h"]
+  share: ["n", "vu"]
+  feat: ["b", "hpc", "acl"]
 ---
 
 SciStor is basic storage hosted on the VU campus. Access is via a "mount" (drive letter).
 
-::: {.description}
+<!--more-->
 
  SciStor is also suited for data output of  lab instruments and high-performance computing (HPC/ADA).
 
@@ -19,6 +24,4 @@ SciStor is basic storage hosted on the VU campus. Access is via a "mount" (drive
 | **Location** | VU Campus (NL) |
 | **File recovery** | Via [snapshots](/tools/scistor/snapshots-data-recovery.qmd) |
 | **Data classification** | High |
-:::
-
 :::

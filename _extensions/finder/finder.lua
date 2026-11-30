@@ -12,10 +12,26 @@ Usage in a .qmd page:
     :::
 
 The data file defines `filter` (the filter groups shown on the left) and
-`tiles` (shown on the right). Paths starting with "/" are resolved
-against the project root, other paths against the directory of the page.
-Keep the tile and description .qmd files in folders whose names start with
-"_" (e.g. _tiles/ and _filter/) so Quarto does not render them as pages.
+`tiles` (the tiles on the right, in display order). Each tile <name> is
+the file _tiles/<name>.qmd next to the data file:
+
+    ---
+    title: SciStor
+    filter:          # quote the values: YAML reads y/n as true/false
+      vol: ["s", "l"]
+      feat: ["b", "hpc"]
+    ---
+
+    Short text shown on the tile.
+
+    <!--more-->
+
+    Further text; the popup shows the whole file.
+
+A tile without <!--more--> has no popup. Paths in the data file (the
+filter descriptions) starting with "/" are resolved against the project
+root, other paths against the directory of the page. Folders starting
+with "_" (_tiles/, _filter/) are not rendered as pages by Quarto.
 The HTML layout comes from the pandoc templates in templates/ (see
 https://pandoc.org/MANUAL.html#template-syntax). Filtering itself is done
 client side by finder.js.
@@ -141,43 +157,45 @@ local function group_context(g, doc_dir)
   return ctx
 end
 
-local function tile_context(id, spec, groups_by_key, doc_dir)
+local function is_more_marker(b)
+  return b.t == "RawBlock" and b.format == "html"
+    and b.text:match("^%s*<!%-%-%s*more%s*%-%->%s*$") ~= nil
+end
+
+-- A tile is the file _tiles/<name>.qmd next to the data file. Its front
+-- matter holds the title and the filter values; the text above <!--more-->
+-- is shown on the tile, the whole text in the popup.
+local function tile_context(name, tiles_dir, groups_by_key)
+  local file = path.join({ tiles_dir, name .. ".qmd" })
+  local content, meta = read_markdown(file)
+  if not content then
+    warn("tile file not found: " .. file)
+    content, meta = {}, {}
+  end
+
   -- Collect and validate the filter values of this tile.
   local match = {}
-  for _, kv in ipairs(ordered(spec.filter)) do
-    local group = groups_by_key[kv.key]
+  for key, list in pairs(meta.filter or {}) do
+    local group = groups_by_key[key]
+    if not group then
+      warn(string.format("tile %s: unknown filter '%s'", name, key))
+    end
     local values = pandoc.List()
-    for _, v in ipairs(kv.value) do
+    for _, v in ipairs(list) do
       local s = stringify(v)
       if group and not group.option_keys[s] then
-        warn(string.format("tile %s: unknown option '%s' for filter '%s'", id, s, kv.key))
+        warn(string.format("tile %s: unknown option '%s' for filter '%s'", name, s, key))
       end
-      table.insert(values, s)
+      values:insert(s)
     end
-    if not group then
-      warn(string.format("tile %s: unknown filter '%s'", id, kv.key))
-    end
-    match[kv.key] = values
+    match[key] = values
   end
 
-  local content, meta = {}, {}
-  if spec.contents then
-    local file = resolve(stringify(spec.contents), doc_dir)
-    local b, m = read_markdown(file)
-    if b then
-      content, meta = b, m
-    else
-      warn("contents file not found: " .. file)
-    end
-  end
-
-  -- Everything from the first `.description` div onwards goes in `details`,
-  -- which the template shows behind a "Read more" link.
   local intro, details = {}, nil
   for _, b in ipairs(content) do
-    if not details and b.t == "Div" and b.classes:includes("description") then
+    if not details and is_more_marker(b) then
       details = {}
-      for _, inner in ipairs(b.content) do table.insert(details, inner) end
+      for _, ib in ipairs(intro) do table.insert(details, ib:clone()) end
     elseif details then
       table.insert(details, b)
     else
@@ -186,7 +204,7 @@ local function tile_context(id, spec, groups_by_key, doc_dir)
   end
 
   return {
-    id = html_escape(id),
+    id = html_escape(name),
     title = meta.title and html_escape(stringify(meta.title)) or nil,
     filter = html_escape(pandoc.json.encode(match)),
     intro = slot(intro),
@@ -236,9 +254,21 @@ function Div(div)
     groups_by_key[g.key] = g
   end
 
-  local tiles = {}
-  for _, kv in ipairs(ordered(data.tiles)) do
-    table.insert(tiles, tile_context(kv.key, as_map(kv.value), groups_by_key, doc_dir))
+  -- Tiles, in the order of the `tiles` list.
+  local tiles_dir = path.join({ path.directory(data_file), "_tiles" })
+  local tiles, listed = {}, {}
+  for _, t in ipairs(data.tiles or {}) do
+    local name = stringify(t)
+    listed[name] = true
+    table.insert(tiles, tile_context(name, tiles_dir, groups_by_key))
+  end
+  -- Warn about tile files that are missing from the list.
+  local ok, files = pcall(pandoc.system.list_directory, tiles_dir)
+  for _, f in ipairs(ok and files or {}) do
+    local name = f:match("^(.+)%.qmd$")
+    if name and not listed[name] then
+      warn(string.format("%s is not listed in tiles of %s", path.join({ tiles_dir, f }), data_file))
+    end
   end
   local group_ctx = {}
   for _, g in ipairs(groups) do table.insert(group_ctx, group_context(g, doc_dir)) end

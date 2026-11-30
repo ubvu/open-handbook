@@ -1,15 +1,20 @@
 ---
 title: SciCloud
+filter:
+  type: ["vd", "vs"]
+  software: ["d", "g", "cli", "i", "h", "w", "c"]
+  hardware: ["s", "data"]
+  scistor: ["y"]
+  res: ["l", "m"]
+  class: ["n", "y"]
 ---
 
 > Typical tasks: Data gathering, Hosting Web Applications, Running Server Applications (Data Transformation, Data Analysis).
 
 [SciCloud](/tools/scicloud/index.qmd) is a VU-hosted platform where researchers can host virtual servers or desktops for their research applications.
 
-::: {.description}
+<!--more-->
 
 Unlike Research Cloud, SciCloud uses a [low fixed price per month](/tools/scicloud/cost_access.qmd), which makes it a cheap option to run applications and websites 24/7.
 
 IT for Research will give you a machine with the basic OS installed. You are responsible for installing applications yourself, although ITvO will usually help you to get started.
-
-:::
