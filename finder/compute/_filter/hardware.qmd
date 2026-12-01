@@ -1,3 +1,14 @@
 ---
 title: "Hardware" 
 ---
+
+## GPU
+Some tasks run a lot faster on systems with a GPU (Graphical Processing Unit), such as using and training Large Language Models (LLMs).
+
+On a desktop environment a faster CPU helps with graphically intensive tools, like Photoshop or ArcGIS.
+
+## Scalable
+Often it is necessary to add extra compute resources and memory, so your tasks run faster or even at all. This is not something you can do on physical hardware like a pc or server, but on HPC and Virtual Servers it is possible to add extra resources. At the same time these resources have a cost. The ability to start small and grow just as big as needed is the most cost effective.
+
+## Large datasets (> 1TB)
+Working with large datasets requires fast storage and preferrably enough RAM to keep the entire dataset in memory. 
