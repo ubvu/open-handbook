@@ -11,14 +11,37 @@ filter:
 
 > Typical tasks: Data gathering, Hosting Web Applications, Running Server Applications (Data Transformation, Data Analysis).
 
-[SURF Research Cloud](/tools/researchcloud/index.qmd) is usually used for server applications, but it is also possible to run Windows or Linux Desktops. 
+[SURF Research Cloud](/tools/researchcloud/index.qmd) is a SURF-hosted platform where researchers can host virtual servers or desktops for their research applications.
 
 <!--more-->
-
-To use Research cloud you need to obtain [credits](/tools/researchcloud/cost_access.qmd#a-wallet-with-credits), although for research projects an NWO small compute grant can usually be obtained.
-
-You only use credits when the machines are running; this means Research Cloud is less suitable for hosting web applications that need to run 24/7.
 
 The idea of Research Cloud is to automatically deploy machines when you need them, this means setting up applications is a more involved process. The upside of this way of working is that there is a growing catalog of premade configurations available. For example, if you want to run a server with [ASReview](https://asreview.nl/) or [Whisper](https://whisperai.com/) you can deploy it with just a few clicks.
 
 Setup and maintenance of applications are your own responsibility. SURF and IT for Research can help you get started, time permitting.
+
+Typical use-cases:
+
+- Hosting [Shiny](https://shiny.posit.co/) apps
+- Hosting a custom database with a web interface
+- Hosting a custom chat application to gather data from participants
+- Hosting licensed software necessary for your lab equipment
+- Hosting a [Galaxy Server](https://galaxyproject.org/)
+- Running software that gathers data from other sources, such as measurement instruments in the field
+- ..and many more
+
+::: {.table header-rows=0}
+|  |  | 
+| ---: | :--- |
+| **Costs** | No direct costs for researchers. To use Research cloud you need to obtain [credits](/tools/researchcloud/cost_access.qmd#a-wallet-with-credits), for research projects an [NWO Small Compute](https://www.surf.nl/en/small-compute-applications-nwo) grant can usually be obtained quickly. You pay for the amount of researchers used per hour. |
+| **Performance and scalability** | Extra RAM, CPU and GPU can be allocated to the machine as needed. Multiple instances of the same configuration can be started. | 
+| **GPU** | Access to a GPU can be configured. |
+| **Destop and GUI applications** | It is possible to install a Desktop OS (Linux or Windows) with applications so you can work via a Remote Desktop client |
+| **Hosting web or other server applications** | Research Cloud is mainly suited to run server applications. Simple websites, online databases, chatbots, ASRreview, Galaxy Server, etc. |
+| **Availability** | Applications can run 24/7, although it is wise to turn off machines as needed so as not to use up credits. |
+| **Installing software** | You can install software on a machine as needed, but note that you are meant to make [automatic installation configurations](https://servicedesk.surf.nl/wiki/spaces/WIKI/pages/17268756/Catalog+items+-+creation+and+management). This is a process that requires a lot of technical know-how. | 
+| **Skills Needed** | Project member with IT admin skills for creating new configurations (catalog items). | 
+| **Location** | SURF (NL) |
+| **Storage** | Research Cloud has its own storage system which is not backed-up. Tools can be installed to access data on Yoda and Research Drive. |
+| **Data classification** | Custom environments suitable for very highly sensitive data can be created. [Contact IT for Research](/topics/itvo.qmd#contact) |
+| **Requesting access** | Via a [form on the SURF Service Portal ](https://servicedesk.surf.nl/) | 
+:::

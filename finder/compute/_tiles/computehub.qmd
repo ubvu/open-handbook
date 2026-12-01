@@ -10,3 +10,24 @@ filter:
 ---
 
 VU IT has built a [Jupyter Notebook environment](/tools/vucomputehub/index.qmd) meant mainly for Education purposes, but accessible for researchers as well. It runs a limited amount of GUI tools.
+
+<!--more-->
+
+Experience the convenience of JupyterHub, allowing you to effortlessly work on your projects directly within your web browser. With a wide range of preconfigured environments to choose from, you can focus on your tasks instead of troubleshooting workspace issues. 
+
+::: {.table header-rows=0}
+|  |  | 
+| ---: | :--- |
+| **Costs** | No direct costs to researchers. |
+| **Performance and scalability** | 4 nodes are available to start an environment on. | 
+| **GPU** | The nodes are provided with an NVIDIA GPU  |
+| **Destop and GUI applications** | The nodes run [jupyterhub](https://jupyter.org/hub) through which a number of applications can be started in your browser. |
+| **Hosting web or other server applications** | - |
+| **Availability** | 24/7 - Jobs are placed in a queue and run when resources are available. |
+| **Installing software** | Not possible, but the number of available applications is growing. | 
+| **Skills Needed** | The compute hub is mostly geared to coding jobs, but a number of desktop applications are available as well. |
+| **Location** | VU campus (NL) |
+| **Storage** | SciStor can be accessed. |
+| **Data classification** | Low, the Compute Hub is not suitable for working with sensitive data.  |
+| **Requesting access** | [Directly available](/tools/vucomputehub/cost_access.qmd#how-to-request-access).  | 
+:::
