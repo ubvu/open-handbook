@@ -18,7 +18,7 @@ website:
           - section: Documentation # Optional, delete section + contents if there are none
             contents: # Add additional documentation pages here. Subsections are possible
               - section: RAP
-              - contents: 
+                contents: 
                 - tools/rap/introduction.qmd 
                 - tools/rap/project.qmd
                 - tools/rap/review.qmd
