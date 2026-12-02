@@ -4,11 +4,13 @@ categories: []
 ---
 
 ## Encrypting your data using Cryptomator
-You can work with your data locally and offline, and synchronize data stored on Research Drive with Nextcloud.  To get started, [install Nexcloud](https://nextcloud.com/install/#desktop-files) and follow the instruction to [set up your NextCloud environment](https://servicedesk.surf.nl/wiki/spaces/WIKI/pages/117178931/RD+Getting+the+Nextcloud+desktop+app).
+You can work with your data locally and offline, and synchronize data stored on Research Drive with your computer using Nextcloud.  To get started, [install Nexcloud](https://nextcloud.com/install/#desktop-files) and follow the instruction to [set up your NextCloud environment](https://servicedesk.surf.nl/wiki/spaces/WIKI/pages/117178931/RD+Getting+the+Nextcloud+desktop+app).
 
 If you need to work offline with privacy-sensitive data, you may be required to encrypt it. An easy way to do this is to use the free tool Cryptomator.
 
 Cryptomator is available for Windows, MacOS and Linux. 
+
+If you are unsure whether you need to use encryption please contact your [privacy champion](https://vu.nl/en/employee/policy-and-organisation/privacy-champions-information).
 
 ## Using Cryptomator
 Download and install [Nextcloud](https://nextcloud.com/install/#desktop-files).
@@ -17,7 +19,6 @@ You can follow the instructions to [set up your NextCloud environment](https://s
 
 When you set up the program it will ask you the name of the server to connect to. Here you have to use the VU RD environment url: https://vu.data.surf.nl/. 
 
-For example: https://tst-test.data.surfsara.nl. 
 
 ## Install Cryptomator
 Download and install from the [Cryptomator](https://cryptomator.org/) site.
@@ -25,7 +26,7 @@ Download and install from the [Cryptomator](https://cryptomator.org/) site.
 ## Create a new Cryptomator vault
 1. Click on the + sign and choose “Create New Vault”
 
-![Create Cryptomator Vault](/public/tools/researchdrive/Create-new-vault.png)
+![Create Cryptomator Vault](/public/tools/researchdrive/new-vault.png)
 
 2. Give the folder a name
 
@@ -35,18 +36,28 @@ Download and install from the [Cryptomator](https://cryptomator.org/) site.
 
 ![Cryptomator folder](/public/tools/researchdrive/Location-choice.png)
 
-4. Set a passphrase
+4. Enter your password
 
-![Enter passphrase](/public/tools/researchdrive/Choose-passphrase-RK.png)
+![Enter password](/public/tools/researchdrive/Choose-passphrase-RK.png)
 
 5. Make sure to create a recovery key 
 
 ![Recovery key](/public/tools/researchdrive/RK.png)
 
+Click  on Copy and paste the recovery key in a text document and store it somewhere where you can retrieve it, in case you have forgotten your password. 
+
 6. The vault will look like a normal folder in NextCloud
 
 ![Vault location](/public/tools/researchdrive/Folder-location.png)
 
-7. When you doubleclick the new folder you will be asked for the passphrase. Enter the correct passphrase and the folder will be opened as normal. You can now work with the vault as with a normal folder.  
+7. Open Vault
 
-![Enter passphrase](/public/tools/researchdrive/Passphrase.png)
+Click on the name of your vault in the left column and enter your password.
+
+![Open vault](/public/tools/researchdrive/open-vault.png)
+
+8. Cryptomator Virtual Drive
+
+When you doubleclick the new folder you will be asked for the password. Enter the correct password and the folder will be opened a virtual drive. You can now work within the vault as with a normal folder.
+
+![Cyrptomator Virtual Drive](/public/tools/researchdrive/Passphrase.png)
