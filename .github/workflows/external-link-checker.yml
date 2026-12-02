@@ -31,6 +31,6 @@ jobs:
 
       - name: Comment PR
         if: steps.changed-files.outputs.any_changed == 'true'
-        uses: thollander/actions-comment-pull-request@v2
+        uses: marocchino/sticky-pull-request-comment@v3
         with:
-          filePath: ./lychee/out.md
+          path: ./lychee/out.md
