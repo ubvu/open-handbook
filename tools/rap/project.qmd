@@ -58,7 +58,7 @@ You can duplicate on of your previous projects to reduce the number of questions
 5. Select the activities of which the answers need to be copied;
 6. Click `Duplicate project` to save the duplicate.
 
-### Ask support on your project
+### Ask support on a project
 If you need support on your project, then you can create a new support ticket. 
 
 N.B. you will need to answer at least question 3 "At which VU Faculty or School is this project situated?" before you can create a support ticket.
@@ -99,34 +99,39 @@ You can now review the prefilled answers.
 
 ![Prefilled answer edited](/public/tools/rap/24_rap_doc_prefilled_answers_3.png)
 
-After you `Save` or `Save and continue` your  answers within an activity become leading, the prefill information and labels will no longer be shown. 
+A prefilled answer remains a suggestion until the activity is saved. Prefill suggestions will only be applied to new unsaved documents and activities.
 
-![After you have saved your anwers](/public/tools/rap/24_rap_doc_prefilled_answers_4.png)
+![After you have saved your anwers](/public/tools/rap/25_rap_doc_prefilled_answers_4.png)
 
-### Ask support on a question
-Within your project journey you can also ask for support on a specific question.
+### Ask support on a document
+During your journey you can ask support on specific questions in the documents and activities. 
 
-![Ask support](/public/tools/rap/24_rap_doc_prefilled_answers_4.png)
+![Ask support](/public/tools/rap/26a_rap_doc_ask_support.png)
 
-Your support ticket will also be shown on the question.
+These tickets will stay visible in the document next to the relevant question. 
 
 ![Support ticket on question](/public/tools/rap/26_rap_doc_ask_support.png)
 
 ### Version history
-Every time that you save changes made to your DMP, you create a new minor version. You can see the current version by clicking on the Data Management Plan in the navigation pane.
+Every time that you save changes made to your document, you create a new minor version of the document. You can see the current version of your document by clicking on the top of the document in the navigation panel.
 
 ![Current version](/public/tools/rap/27_rap_doc_version_history.png)
 
-Scroll to the bottom of the screen to see the complete version history.
+Scroll to the bottom of your screen to see the complete version history of the document.
 
 ![Version history](/public/tools/rap/28_rap_doc_version_history_2.png)
 
-A major version is created after you submit a DMP. 
+A major version is created after you submit a document. When a major version is created RAP generates a DOC and PDF export of that version.
 
 ![Major version](/public/tools/rap/34_rap_doc_version_history_major.png)
 
-### Workflow status
-When you are working on the DMP there are several Activities that need to be completed. You can see your progress in the navigation pane.
+### Status
+Documents have there own status separate from the status of the overall project. 
+
+- `Open`: a document is open when its available activities are open and no work has been saved. 
+- `In progress`: at least one activity is in progress or completed in the document. 
+- `In review`: a submitted document becomes In review when a review workflow has been configured for your faculty or school. During review activities are read-only by default.
+- `Completed`: A document becomes completed when it has been submitted and no review is required or if the review process has been completed successfully. Completed documents are locked to protect the submitted content and version history. 
 
 ![Your progress](/public/tools/rap/29_rap_doc_status.png)
 
@@ -138,62 +143,54 @@ When you have answered all required questions then the status of the Activity wi
 
 ![Completed](/public/tools/rap/31_rap_doc_status_completed.png)
 
-When you have completed all the Activities and you are satisfied with all your answers, you can 'Submit' your DMP.
+When you have completed all the Activities and you are satisfied with all your answers, you can 'Submit' your document.
 
 ![Ready to submit](/public/tools/rap/32_rap_doc_submit_raw.png)
 
-![Submit](/public/tools/rap/33_rap_doc_submit_2)
+![Submit](/public/tools/rap/33_rap_doc_submit_2.png)
 
-The status of your DMP will then change to `In review` or `Completed`. This depents on the workflow used by your Faculty or School. 
+After you have submitted the document the status is changed to `In review` or `Completed`, depending on the configuration of the review process at your faculty or school.
 
-If the DMP needs to be reviewed by the support staff, then the workflow will be: Open > In progress > In review > Completed.
-
-If the DMP does not need to be reviewd, then the workflow will be: Open > In progress > Completed.
-
-During review the Activities are in `Read-only` mode. 
-
-When you want to make changes to a completed DMP, you will need to `Reopen` the Form.
+When you want to make changes to a completed document, you will first need to `Reopen` the document.
 
 ### Review comments
-In the case of a document that is reviewed but needs adjustments you will receive a notification that review is done but several changes are needed. 
+If the document has been reviewed by the support staff, but needs adjustments, you will be notified by email and/or message in RAP.
 
 ![Notification review completed](/public/tools/rap/52_rap_doc_project_notification_2.png)
 
-After opening the project in RAP you will see where review comments are left by the support staff. You can now start improving your answers. 
+By opening the project in RAP you will see where review comments have been left by the support staff. You can now start making the necessary adjustments. 
 
 ![Review comments](/public/tools/rap/53_rap_doc_project_comments.png)
 
-When you are finished with improving your document, you can submit it for review again. 
+When you are finished, you can submit the improved version. 
 
 ### Ethics
-It depents on your Faculty or School and on your answers within the project information and the DMP if your project journey also includes an Ethics Form. 
-
-The Ethics Form works in the same way as the DMP.
+It depents on your faculty or school, and on your previous answers if your project journey also includes Ethics. These documents work in the same way as the DMP.
 
 ### Tasks
-The support staff of your Faculty or School can also add ad hoc activities to your project journey.
+The support staff of your faculty or school can also add ad-hoc activities needed for your project journey.
 
-These are shown in your project journey as `Tasks`.
+These ad-hoc activites are shown in your project journey as `Tasks`.
 
 They may be used when a researcher needs to:
 
-- Confirm an additional agreement or action.
-- Provide a document that was not part of the original Journey.
-- Request a ServiceNow service.
-- Complete a follow-up action resulting from a support conversation.
-- Supply additional information required for review.
+- Confirm an additional agreement or action;
+- Provide a document that was not part of the original Journey;
+- Request a ServiceNow service;
+- Complete a follow-up action resulting from a support conversation;
+- Supply additional information required for review;
 - Address a project-specific requirement.
 
-Tasks work in the same way as standard activities.
+These tasks work in the same way as regular activities.
 
 ![Tasks overview](/public/tools/rap/35_rap_doc_tasks.png)
 
 ![Task selected](/public/tools/rap/36_rap_doc_task.png)
 
 ### Documents
-Here you can view the project files uploaded through project activities and generated document versions.
+Here you can see the project files that you have generated or uploaded through project activities.
 
-You can download or view the files in context of the project journey.
+You can download or open these files in context of the project journey.
 
 ![Project files](/public/tools/rap/37_rap_doc_document.png)
 

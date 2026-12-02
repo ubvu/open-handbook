@@ -17,9 +17,7 @@ website:
           - tools/rap/known_issues.qmd # Optional, delete if not necessary
           - section: Documentation # Optional, delete section + contents if there are none
             contents: # Add additional documentation pages here. Subsections are possible
-              - section: RAP
-                contents: 
-                - tools/rap/introduction.qmd 
-                - tools/rap/project.qmd
-                - tools/rap/review.qmd
+              - tools/rap/introduction.qmd 
+              - tools/rap/project.qmd
+              - tools/rap/review.qmd
 # Rename application and add to _quarto.yml
