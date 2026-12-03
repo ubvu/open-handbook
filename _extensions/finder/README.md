@@ -32,9 +32,7 @@ Introduction text.
 :::
 ```
 
-- `data` is the path to the data file. A path starting with `/` is relative
-  to the project root; any other path is relative to the page. The default
-  is `data.yml` next to the page.
+- `data` is the path to the data file. 
 - Content written inside the div is shown above the finder.
 - Other classes on the div are kept. Use Quarto's
   [column classes](https://quarto.org/docs/authoring/article-layout.html)
