@@ -1,0 +1,47 @@
+---
+title: "Confidentiality risk Low, risk on Integrity"
+filter:
+  confidentiality: ["low"]
+  integrity: ["multiple-editors", "research-impact", "participant-impact"]
+  availability: ["none"]
+---
+
+Some action required regarding choosing the right storage solution. Some mandatory checks.
+
+<!--more-->
+
+***Follow questions and instructions below.***
+
+**Additional questions on Integrity**
+
+First some additional questions on the exact level of risk regarding Integrity, this helps finding the right (storage) solution(s) for you research project.
+
+Check the three questions below. The highest level found is used as the overall level of risk for Integrity.
+
+- *Specify multiple people with access to the data*
+    - Multiple users in project and within VU with read access: Medium
+    - Multiple users outside project or outside VU with read access: High
+    - User or users outside project with edit access: High
+- *Specify impact on research if data is corrupted after collection (and collection can not be done again):*
+    - Minimal to none (only ego's hurt): Low
+    - Moderate (financial impact, delay in publication): Medium
+    - Severe: High
+- *Specify impact on research participants if data is corrupted after collection*:
+    - Data not publicly available and/or data not needed for follow up actions: Medium
+    - Otherwise: High
+
+**Select storage option**
+
+Storage options can be found using [the Storage Finder](/guides/storage-finder.qmd).
+
+Select "Low" at Data Classification (Confidentiality).
+
+If Integrity is critical a solution providing proper access management, monitoring and logging should be selected. Solutions suitable for Data Classification (Confidentiality) High include those items.
+
+It is required to do a full CIA classification (Dutch: BIV classificatie). For bigger research projects or projects with high public profile, it's also required.
+
+Please contact the [Security and Privacy Team](https://vu.nl/en/employee/privacy-and-information-security/security-privacy) for requesting a CIA/BIV classification.
+
+No personal data is involved. A DPIA is not required.
+
+Use steps above to further complete the DMP.

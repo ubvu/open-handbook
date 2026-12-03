@@ -1,0 +1,53 @@
+---
+title: "Confidentiality risk Medium, risk on Availability"
+filter:
+  confidentiality: ["m-advanced", "m-personal"]
+  integrity: ["none"]
+  availability: ["always-on", "downtime-harm", "loss-stops-project", "long-term"]
+---
+
+Some actions are required. Some mandatory checks are needed.
+
+<!--more-->
+
+***Please read instructions for next steps and answer the extra questions for your project.***
+
+**Additional questions**
+
+Some additional questions on the exact level of risk regarding Availability, this helps finding the right (storage) solution(s) for your research project.
+
+Check the three questions below. The highest level found is used as the overall level of risk for Availability.
+
+- *How readily do your data need to be available to you or your research team?*
+    - 7 days a week 24 hour a day: High
+    - Frequent, but not 24/7 (for example working hours): Medium
+    - Anything less frequent: Low
+- *How long would data need to be unavailable for your research project to suffer serious harm (i.e. not just minor inconveniences)?*
+    - Up to one hour: High
+    - Up to one day: Medium
+    - Up to one week or longer: Low
+- *How long will the data need to be stored and maintained?*
+    - Up to 10 years after the last research publication is published: Low
+    - Indefinitely: High
+
+**Finding storage**
+
+If no direct identifiable personal data is involved, you can select a storage option using the [Storage Finder](/guides/storage-finder.qmd). Select "M" at Data Classification - Confidentiality.
+
+If accessibility is most important, a solution providing good backup and 99.9% uptime should be found
+
+If data loss or long term storage is important, proper backups and a future proof solution should be selected.
+
+Options provided by the VU as shown in Storage Finder are suitable for both aspects, except portable storage, SurfDrive and Google Drive.
+
+If one of the chosen items is of critical importance, please contact the RDM Support Desk for further advice.
+
+**Further steps**
+
+Given the level of risk a full CIA Classification (Dutch: BIV classificatie) is needed. Please contact the [Security Team](https://vu.nl/en/employee/privacy-and-information-security/security-privacy) for requesting a CIA/BIV classification (online).
+
+For bigger research projects or projects with high public profile, it is recommended to do the CIA/BIV together with an ISO.
+
+A DPIA (Data Protection Impact Assessment) may be legally required when personal data is involved. Please contact with your [Privacy Champion](https://vu.nl/en/employee/privacy-and-information-security/privacy-champions-information).
+
+Use feedback from all steps above to fill the DMP. You can use [DMPOnline](https://dmponline.vu.nl/?perform_check=false) for this ([introduction](https://vu.nl/en/employee/university-library/data-management-plan-tool))
