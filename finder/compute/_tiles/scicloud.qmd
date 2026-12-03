@@ -1,0 +1,45 @@
+---
+title: SciCloud
+filter:
+  type: ["vd", "vs"]
+  software: ["d", "g", "cli", "i", "h", "w", "c"]
+  hardware: ["s", "data"]
+  scistor: ["y"]
+  resources: ["l", "m"]
+  classification: ["n", "y"]
+---
+
+> Typical tasks: Data gathering, Hosting Web Applications, Running Server Applications (Data Transformation, Data Analysis).
+
+[SciCloud](/tools/scicloud/index.qmd) is a VU-hosted platform where researchers can host virtual servers or desktops for their research applications.
+
+<!--more-->
+
+IT for Research will give you a machine with the basic OS installed. You are responsible for installing applications yourself, although ITvO will usually help you to get started.
+
+Typical use-cases:
+
+- Hosting [Shiny](https://shiny.posit.co/) apps
+- Hosting a custom database with a web interface
+- Hosting a custom chat application to gather data from participants
+- Hosting licensed software necessary for your lab equipment
+- Hosting a [Galaxy Server](https://galaxyproject.org/)
+- Running software that gathers data from other sources, such as measurement instruments in the field
+- ..and many more
+
+::: {.table header-rows=0}
+|  |  | 
+| ---: | :--- |
+| **Costs** | [Fixed low cost](/tools/scicloud/cost_access.qmd#are-there-costs-involved)) per month, depending on resources used. |
+| **Performance and scalability** | Extra RAM and CPU can be allocated to the machine as needed. Multiple instances of the same configuration can be started. | 
+| **GPU** | - |
+| **Destop and GUI applications** | It is possible to install a Desktop OS (Linux) with applications so you can work via a Remote Desktop client. |
+| **Hosting web or other server applications** | SciCloud is well suited to run server applications. Simple websites, online databases, chatbots, Galaxy Server, etc. |
+| **Availability** | Applications can run 24/7 |
+| **Installing software** | You can install software yourself as needed. | 
+| **Skills Needed** | Project member needed with some Linux Command-Line skills and some IT admin skills needed to install and manage your applications. | 
+| **Location** | VU Campus (NL) |
+| **Storage** | SciCloud is directly connected to [SciStor](/tools/scistor/index.qmd). Tools can be installed to access data on Yoda and Research Drive. |
+| **Data classification** | Custom environments suitable for highly sensitive can be created. [Contact IT for Research](/topics/itvo.qmd#contact) |
+| **Requesting access** | Via a [form on ServiceNow](/tools/scicloud/cost_access.qmd#how-to-request-access) | 
+:::

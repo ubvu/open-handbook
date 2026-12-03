@@ -1,0 +1,27 @@
+---
+title: "Software and tooling" 
+---
+
+## Desktop tools
+You probably started working with your research data on a laptop and are skilled in using desktop tools (R, Stata, SPSS, QGIS, etc.). The moment you run into the limits of your hardware, because tasks don't run at all or take longer than a work-day. That is the moment you need to look for another compute platform. 
+
+The best option in the long run is High Performance Computing (HPC) because it scales so well. But it does not support running the familiar  desktop tools and you will need to learn new skills: coding and the command-line. These are very useful skills for any researcher, but you might not have time to spend on learning. In that case there are a couple of options where you can run desktop tools and even leave them running overnight.
+
+## Install your own software
+In most cases you will need a particular peace of software, either a desktop tool if those are supported on the platform or a specific set of tools you can use in your code on HPC.
+
+## Host server software
+This is a specific use-case where you need a place to "host" an application. That could be specific application, like software to control lab equipment, but often it is some kind of web application: a simple website, an online database with advanced search facilities, a chatbot you want to use with test subjects, etc. It might need to run 24/7 and be accessible over the internet. 
+
+## Containers
+To avoid conflicting requirements for different pieces of software, running the software in a [container](https://en.wikipedia.org/wiki/OS-level_virtualization) might be a solution. This way the application can run inside its own OS with any software dependencies. This approach has a number of advantages:
+
+- Easier to spin up multiple instances of an application.
+- Platform-independent; easy to develop on your laptop and then deploy somewhere else.
+- More reproducible; your Docker and compose files document your setup and make it easier for others to setup the exact same environment.
+- Can use software dependencies that cannot be directly installed on the system.
+- Things don't break as easily on OS updates.
+
+Containers can be used to run server software such as web applications, but they can also run specific configurations of software on HPC that would otherwise be very difficult to install.
+
+Popular open source platforms are [Docker](https://www.docker.com/) and [Podman](https://podman.io/). If you are starting out with containers, IT for Research suggests learning Podman.

@@ -1,0 +1,25 @@
+<fieldset class="finder-group" data-key="$it.key$" data-type="$it.type$">
+  <legend>$it.title$</legend>
+$if(it.description)$
+  <button type="button" class="finder-info btn btn-link p-0" data-bs-toggle="modal" data-bs-target="#finder-info-$it.key$">More information</button>
+  <div class="finder-modal modal fade" id="finder-info-$it.key$" tabindex="-1" aria-labelledby="finder-info-$it.key$-title" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title fs-5" id="finder-info-$it.key$-title">$it.title$</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          $it.description$
+        </div>
+      </div>
+    </div>
+  </div>
+$endif$
+$for(it.options)$
+  <div class="finder-option">
+    <input type="$it.input_type$" name="$it.name$" value="$it.value$" id="$it.id$">
+    <label for="$it.id$">$it.label$</label>
+  </div>
+$endfor$
+</fieldset>

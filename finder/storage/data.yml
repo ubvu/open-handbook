@@ -1,0 +1,32 @@
+filter:
+  - volume:
+    - title: "Data Volume"
+    - options:
+      - s: "< 1TB"
+      - l: "> 1TB"
+    - type: single
+  - classification:
+    - title: "Data Classification"
+    - options:
+      - l: "Low"
+      - m: "Middle"
+      - h: "High"
+      - vh: "Very High"
+    - type: single
+  - sharing:
+    - title: "Data Sharing"
+    - options:
+      - n: "Not needed"
+      - vu: "With VU colleagues"
+      - all: "With anyone"
+    - type: single
+  - features:
+    - title: "Features"
+    - options:
+        - hpc: "ADA HPC connected"
+        - col: "Collaboration tools"
+        - acl: "Fine-grained access rights"
+    - type: multi
+
+# Tiles in display order; each one is _tiles/<name>.qmd.
+tiles: [yoda, researchdrive, scistor, onedrive, teams, portable, custom]
