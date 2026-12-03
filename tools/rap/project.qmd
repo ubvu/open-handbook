@@ -1,0 +1,214 @@
+---
+title: Project manual
+categories:
+---
+
+This part of the documentation is primarily for researchers.
+
+## Homepage researcher
+
+This is your homepage in RAP. It lists your projects and support tickets.
+
+![Homepage](/public/tools/rap/10_rap_doc_homepage.png)
+
+### Project
+
+You can start a new research project by clicking on the button `New Project`. 
+
+![New project](/public/tools/rap/1_rap_startpage_create_project_button.png)
+
+You can also continue with an existing project by clicking on the project in the result list.
+
+![Existing project](/public/tools/rap/11_rap_doc_existing_project.png)
+
+### Notifications
+
+You can view the notifications you have received.
+
+![Notifications](/public/tools/rap/12_rap_doc_notifications.png)
+
+### Profile
+
+You can add a profile picture and modify your display name.
+
+![My profile](/public/tools/rap/13_rap_doc_profile.png)
+
+## Project information
+The first step is setting up your project. Provide the project information, contact details and collaborators. This information is important because it will be used to create your project journey. After saving this information you can continue with your journey. 
+
+### Mandatory questions
+Some questions are `Required` to be filled in before you can continue. 
+
+![Required](/public/tools/rap/14_rap_doc_required_field.png)
+
+### Guidance texts
+The guidance texts provide helpful information on how to answer the question.
+
+![Guidance text](/public/tools/rap/15_rap_doc_guidance.png)
+
+### Duplicate projects
+You can duplicate on of your previous projects to reduce the number of questions that you need to answer again for a new project. 
+
+![Duplicate project](/public/tools/rap/16_rap_doc_duplicate_project.png)
+
+1. Open a previous project;
+2. Go to `Project information`;
+3. Click `Duplicate project`;
+4. Give the duplicate project a new name;
+5. Select the activities of which the answers need to be copied;
+6. Click `Duplicate project` to save the duplicate.
+
+### Ask support on a project
+If you need support on your project, then you can create a new support ticket. 
+
+N.B. you will need to answer at least question 3 "At which VU Faculty or School is this project situated?" before you can create a support ticket.
+
+![New support ticket](/public/tools/rap/17_rap_doc_support_general_ticket.png)
+
+## Project journey
+Now that you've completed and saved your project information, you can begin working through your project journey.  
+
+The journey displays the Forms and the Activities that you need to complete, tailored to your project. Activities may appear, disappear or change depending on your Faculty or School and on how you answer questions. Please note that this may result in non-consecutive numbering.  
+
+![Your journey](/public/tools/rap/18_rap_doc_journey.png)
+
+At the left of your screen you see the navigation panel and your progress. 
+
+### Data Management Plan
+Documents and Activities are related. By completing a Document or Activity a following Document or Activity will be prefilled. Therefore we advise you to go through the Documents and Activities in order. You may deviate from this order, but that will mean less prefilled information.
+
+At the right you see the button `Start with the DMP`. 
+
+### Import existing DMP
+If you have an existing DMP in DMPonline, you can import that DMP in RAP. 
+
+N.B. the result will depend on the template and its version in DMPonline.
+
+![Import existing DMP](/public/tools/rap/19_rap_doc_import_existing_dmp.png)
+
+![Choose CSV file](/public/tools/rap/20_rap_doc_import_existing_dmp_2.png)
+
+![Answers ready for review](/public/tools/rap/21_rap_doc_import_existing_dmp_3.png)
+
+### Prefilled answers
+You can now review the prefilled answers. 
+
+![Prefilled answers](/public/tools/rap/22_rap_doc_prefilled_answers.png)
+
+![Prefilled answer](/public/tools/rap/23_rap_doc_prefilled_answers_2.png)
+
+![Prefilled answer edited](/public/tools/rap/24_rap_doc_prefilled_answers_3.png)
+
+A prefilled answer remains a suggestion until the activity is saved. Prefill suggestions will only be applied to new unsaved documents and activities.
+
+![After you have saved your anwers](/public/tools/rap/25_rap_doc_prefilled_answers_4.png)
+
+### Ask support on a document
+During your journey you can ask support on specific questions in the documents and activities. 
+
+![Ask support](/public/tools/rap/26a_rap_doc_ask_support.png)
+
+These tickets will stay visible in the document next to the relevant question.
+
+![Support ticket on question](/public/tools/rap/26_rap_doc_ask_support.png)
+
+### Version history
+Every time that you save changes made to your document, you create a new minor version of the document. You can see the current version of your document by clicking on the top of the document in the navigation panel.
+
+![Current version](/public/tools/rap/27_rap_doc_version_history.png)
+
+Scroll to the bottom of your screen to see the complete version history of the document.
+
+![Version history](/public/tools/rap/28_rap_doc_version_history_2.png)
+
+A major version is created after you submit a document. When a major version is created RAP generates a DOC and PDF export of that version.
+
+![Major version](/public/tools/rap/34_rap_doc_version_history_major.png)
+
+### Status
+Documents have there own status separate from the status of the overall project. 
+
+- `Open`: a document is open when its available activities are open and no work has been saved. 
+- `In progress`: at least one activity is in progress or completed in the document. 
+- `In review`: a submitted document becomes In review when a review workflow has been configured for your faculty or school. During review activities are read-only by default.
+- `Completed`: A document becomes completed when it has been submitted and no review is required or if the review process has been completed successfully. Completed documents are locked to protect the submitted content and version history. 
+
+![Your progress](/public/tools/rap/29_rap_doc_status.png)
+
+When you are still working on an Activity, then the status of the Activity will be set to `In progress`.
+
+![In progress](/public/tools/rap/30_rap_doc_status_in_progress.png)
+
+When you have answered all required questions then the status of the Activity will be set to `Completed`.
+
+![Completed](/public/tools/rap/31_rap_doc_status_completed.png)
+
+When you have completed all the Activities and you are satisfied with all your answers, you can 'Submit' your document.
+
+![Ready to submit](/public/tools/rap/32_rap_doc_submit_raw.png)
+
+![Submit](/public/tools/rap/33_rap_doc_submit_2.png)
+
+After you have submitted the document the status is changed to `In review` or `Completed`, depending on the configuration of the review process at your faculty or school.
+
+When you want to make changes to a completed document, you will first need to `Reopen` the document.
+
+### Review comments
+If the document has been reviewed by the support staff, but needs adjustments, you will be notified by email and/or message in RAP.
+
+![Notification review completed](/public/tools/rap/52_rap_doc_project_notification_2.png)
+
+By opening the project in RAP you will see where review comments have been left by the support staff. You can now start making the necessary adjustments. 
+
+N.B. The indicators for new comments shown in the navigation panel disappear after you have seen the review comment.
+
+![Review comments](/public/tools/rap/53_rap_doc_project_comments.png)
+
+When you are finished, you can submit your improved version. 
+
+### Ethics
+It depents on your faculty or school, and on your previous answers if your project journey also includes Ethics. The Ethics documents are different from faculty to These documents work in the same way as the DMP.
+
+![Ethics](/public/tools/rap/60_rap_doc_project_ethics.png)
+
+### Tasks
+The support staff of your faculty or school can also add ad-hoc activities needed for your project journey.
+
+These ad-hoc activites are shown in your project journey as `Tasks`.
+
+They may be used when a researcher needs to:
+
+- Confirm an additional agreement or action;
+- Provide a document that was not part of the original Journey;
+- Request a ServiceNow service;
+- Complete a follow-up action resulting from a support conversation;
+- Supply additional information required for review;
+- Address a project-specific requirement.
+
+These tasks work in the same way as regular activities.
+
+![Tasks overview](/public/tools/rap/35_rap_doc_tasks.png)
+
+![Task selected](/public/tools/rap/36_rap_doc_task.png)
+
+### Documents
+Here you can see the project files that you have generated or uploaded through project activities.
+
+You can download or open these files in context of the project journey.
+
+![Project files](/public/tools/rap/37_rap_doc_document.png)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
