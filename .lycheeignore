@@ -27,11 +27,15 @@ github\.com/ubvu/open-handbook
 ^https://research\.vu\.nl/
 ^https://academic\.oup\.com/gigascience
 ^https://scitation\.aip\.org/content/aip/journal/jpcrd/browse
+# 403 for lychee's own user agent
+^https://learn\.qualtrics\.com/
+^https://danstraining\.moodlecloud\.com/
 
 # Login walls (401 / redirect to sign-in)
 ^https://forms\.gle/
 ^https://data\.yoda\.vu\.nl/
 ^https://www\.scopus\.com/
+^https://vunl\.sharepoint\.com/
 
 # Dummy, placeholder or API URLs used as examples in code, not as links
 ^https://github\.com/repository/your_code

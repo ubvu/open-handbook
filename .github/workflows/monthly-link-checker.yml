@@ -36,7 +36,8 @@ jobs:
             --host-concurrency 2
             --host-request-interval 500ms
             --accept '100..=103,200..=299,429'
-            --user-agent 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36'
+            --scheme https
+            --scheme http
             --exclude-path _site
             --exclude-path node_modules
             './**/*.qmd'
