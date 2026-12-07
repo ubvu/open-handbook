@@ -11,7 +11,6 @@
 doi\.org
 data\.4tu\.nl
 isbn\.org
-github\.com/ubvu/open-handbook
 
 # Added 2026/12/07
 # 403
@@ -27,11 +26,12 @@ github\.com/ubvu/open-handbook
 ^https://research\.vu\.nl/
 ^https://support\.elabnext\.com/
 ^https://www\.iso\.org/
+^https://guides\.ithenticate\.com/
 # Akamai "Access Denied" (403)
 ^https://nl\.mathworks\.com/
+# Other bot protection
 ^https://academic\.oup\.com/gigascience
 ^https://scitation\.aip\.org/content/aip/journal/jpcrd/browse
-^https://guides\.ithenticate\.com/
 # 403 for lychee's own user agent
 ^https://learn\.qualtrics\.com/
 ^https://danstraining\.moodlecloud\.com/
@@ -41,6 +41,14 @@ github\.com/ubvu/open-handbook
 ^https://data\.yoda\.vu\.nl/
 ^https://www\.scopus\.com/
 ^https://vunl\.sharepoint\.com/
+
+# ----- NOT LISTED IN THE ISSUE -----
+# The monthly link check lists every URL skipped by a pattern above this line in its
+# issue, so an editor can try them by hand. Patterns below this line are skipped too,
+# but left out of that list.
+
+# This repository's own pull requests, issues and contributor pages
+github\.com/ubvu/open-handbook
 
 # Dummy, placeholder or API URLs used as examples in code, not as links
 ^https://github\.com/repository/your_code

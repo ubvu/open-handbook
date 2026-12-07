@@ -73,6 +73,27 @@ jobs:
                 (if .span.line then " ([line \(.span.line)](\($repo)/blob/\($sha)/\($file)#L\(.span.line)))" else "" end)),
               ""
             ' lychee/out.json
+
+            # URLs skipped because they match a pattern in .lycheeignore, so an editor can
+            # check them by hand. lychee does not say which exclude rule skipped a URL, so
+            # match the excluded URLs against the .lycheeignore patterns here. Only the
+            # patterns above the "NOT LISTED IN THE ISSUE" line count.
+            skipped=$(jq -r --rawfile ignore .lycheeignore '
+              ($ignore | split("NOT LISTED IN THE ISSUE")[0]
+                | split("\n") | map(sub("^\\s+|\\s+$"; "g"))
+                | map(select(length > 0 and (startswith("#") | not)))) as $patterns |
+              [.excluded_map[]?[] | .url
+                | select(. as $u | any($patterns[]; . as $p | $u | test($p)))]
+              | unique[] | "- <\(.)>"
+            ' lychee/out.json)
+            if [ -n "$skipped" ]; then
+              echo "## Skipped links"
+              echo
+              echo "These links match a pattern in [\`.lycheeignore\`]($REPO_URL/blob/main/.lycheeignore), so lychee did not check them."
+              echo "Open them in a browser now and then to make sure they still work."
+              echo
+              echo "$skipped"
+            fi
           } > issue.md
 
           # GitHub rejects issue bodies over 65536 characters
