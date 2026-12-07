@@ -1,0 +1,14 @@
+# URLs that lychee reports as broken but that work in a browser
+# (bot protection, rate limiting, login walls, ...).
+# Lychee reads this file automatically when it runs from the repository root.
+#
+# One regular expression per line, matched against the full URL.
+# Escape dots and anchor where useful, e.g.:
+#   ^https://www\.example\.org/some/page
+# Add a comment above each entry saying why it is excluded.
+
+# Excluded since the PR link checker was set up
+doi\.org
+data\.4tu\.nl
+isbn\.org
+github\.com/ubvu/open-handbook
