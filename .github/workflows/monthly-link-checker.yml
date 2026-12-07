@@ -5,8 +5,6 @@ on:
     # 06:00 UTC on the first day of every month
     - cron: "0 6 1 * *"
   workflow_dispatch:
-  push: # TEMP: for testing on the fork, remove before opening the PR
-    branches: [check-all-external-links]
 
 permissions:
   contents: read
