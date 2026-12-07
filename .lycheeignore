@@ -21,11 +21,21 @@ https://capitalizemytitle\.com/style/APA/
 https://towardsdatascience\.com/documenting-python-code-with-sphinx-554e1d6c4f6d
 
 # Bot protection
-https://servicedesk\.surf\.nl/wiki/display/WIKI/SURF+Research+Cloud
-https://servicedesk\.surf\.nl/wiki/spaces/WIKI/pages/19824798/Data+handling+in+Yoda+iRODS+using+iCommands#DatahandlinginYoda%2FiRODSusingiCommands-Createcollectionsandnavigate
-https://servicedesk\.surf\.nl/wiki/display/WIKI/Snellius
+# SURF wiki: Anubis challenge (401) for every non-browser client
+^https://servicedesk\.surf\.nl/wiki/
+# Cloudflare challenge (403)
+^https://research\.vu\.nl/
 https://academic\.oup\.com/gigascience
 https://scitation\.aip\.org/content/aip/journal/jpcrd/browse
 
-# Dummy
+# Login walls (401 / redirect to sign-in)
+^https://forms\.gle/
+^https://data\.yoda\.vu\.nl/
+^https://www\.scopus\.com/
+
+# Dummy, placeholder or API URLs used as examples in code, not as links
 https://github\.com/repository/your_code
+^http://proxy\.labs\.vu\.nl:8080
+^https://filesender\.surf\.nl/rest\.php
+%GOCMD_VER%
+^docker://
