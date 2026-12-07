@@ -42,6 +42,11 @@ isbn\.org
 ^https://www\.scopus\.com/
 ^https://vunl\.sharepoint\.com/
 
+# Not accessible outside campus
+^https://one\.labs\.vu\.nl/
+^https://download\.vu\.nl/
+
+
 # ----- NOT LISTED IN THE ISSUE -----
 # The monthly link check lists every URL skipped by a pattern above this line in its
 # issue, so an editor can try them by hand. Patterns below this line are skipped too,
