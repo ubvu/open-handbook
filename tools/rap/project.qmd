@@ -131,7 +131,9 @@ Documents have there own status separate from the status of the overall project.
 - `Open`: a document is open when its available activities are open and no work has been saved. 
 - `In progress`: at least one activity is in progress or completed in the document. 
 - `In review`: a submitted document becomes In review when a review workflow has been configured for your faculty or school. During review activities are read-only by default.
+- `Reviewed`: Reviewed is a state that is only used by and visible for support staff. A document becomes reviewed when the review process was not completed successfully and you need to make further changes to your document.
 - `Completed`: A document becomes completed when it has been submitted and no review is required or if the review process has been completed successfully. Completed documents are locked to protect the submitted content and version history. 
+- `On hold`: On Hold is an internal state used when a document no longer applies because its condition evaluates to false. On Hold documents are not shown in your Journey and do not contribute to progress. If your document, activiy or question later becomes relevant again, RAP can reactivate it.
 
 ![Your progress](/public/tools/rap/29_rap_doc_status.png)
 
@@ -180,7 +182,7 @@ They may be used when a researcher needs to:
 
 - Confirm an additional agreement or action;
 - Provide a document that was not part of the original Journey;
-- Request a ServiceNow service (e.g. request [Yoda](/tools/yoda/index.qmd);
+- Request a ServiceNow service e.g. request [Yoda](/tools/yoda/index.qmd);
 - Complete a follow-up action resulting from a support conversation;
 - Supply additional information required for review;
 - Address a project-specific requirement.
