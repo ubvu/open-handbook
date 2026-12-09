@@ -1,0 +1,48 @@
+---
+title: Document version and status
+categories:
+description: "This page explains how document versions and the workflow status works"
+---
+
+### Version history
+Every time that you save changes made to your document, you create a new minor version of the document. You can see the current version of your document by clicking on the top of the document in the navigation panel.
+
+![Current version](/public/tools/rap/27_rap_doc_version_history.png)
+
+Scroll to the bottom of your screen to see the complete version history of the document.
+
+![Version history](/public/tools/rap/28_rap_doc_version_history_2.png)
+
+A major version is created after you submit a document. When a major version is created RAP generates a DOC and PDF export of that version.
+
+![Major version](/public/tools/rap/34_rap_doc_version_history_major.png)
+
+### Workflow status
+Documents have there own status separate from the status of the overall project. 
+
+- `Open`: a document is open when its available activities are open and no work has been saved. 
+- `In progress`: at least one activity is in progress or completed in the document. 
+- `In review`: a submitted document becomes In review when a review workflow has been configured for your faculty or school. During review activities are read-only by default.
+- `Reviewed`: Reviewed is a state that is only used by and visible for support staff. A document becomes reviewed when the review process was not completed successfully and you need to make further changes to your document.
+- `Completed`: A document becomes completed when it has been submitted and no review is required or if the review process has been completed successfully. Completed documents are locked to protect the submitted content and version history. 
+- `On hold`: On Hold is an internal state used when a document no longer applies because its condition evaluates to false. On Hold documents are not shown in your Journey and do not contribute to progress. If your document, activiy or question later becomes relevant again, RAP can reactivate it.
+
+![Your progress](/public/tools/rap/29_rap_doc_status.png)
+
+When you are still working on an Activity, then the status of the Activity will be set to `In progress`.
+
+![In progress](/public/tools/rap/30_rap_doc_status_in_progress.png)
+
+When you have answered all required questions then the status of the Activity will be set to `Completed`.
+
+![Completed](/public/tools/rap/31_rap_doc_status_completed.png)
+
+When you have completed all the Activities and you are satisfied with all your answers, you can 'Submit' your document.
+
+![Ready to submit](/public/tools/rap/32_rap_doc_submit_raw.png)
+
+![Submit](/public/tools/rap/33_rap_doc_submit_2.png)
+
+After you have submitted the document the status is changed to `In review` or `Completed`, depending on the configuration of the review process at your faculty or school.
+
+When you want to make changes to a completed document, you will first need to `Reopen` the document.
