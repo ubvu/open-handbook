@@ -12,23 +12,9 @@ You can also connect to ADA through the public stepstone `ssh.data.vu.nl`. If yo
 
 ## Check Your Available Space
 
-Your ADA home directory (`$HOME`) is on SciStor, and all ADA nodes share it. Guest users have up to **200 gigabytes (GB)** in their home directory. Existing data, Python environments, notebooks, software, and results also count toward this limit.
+Before downloading, follow [Check Your Home Directory Quota](scistor.qmd#check-your-home-directory-quota) to check your storage limit, used space, and available space. For a SciStor project folder, use the [SciStor reporting site guide](../scistor/reporting-site.qmd) to check its allocated space and current usage.
 
-Check your current usage before downloading:
-
-```bash
-du -sh "$HOME"
-```
-
-To find large top-level directories:
-
-```bash
-du -sh "$HOME"/* 2>/dev/null | sort -h
-```
-
-> **Warning**
->
-> A 150 GB download will not fit if 70 GB of your 200 GB allowance is already occupied. Use a SciStor project directory with sufficient capacity or contact IT for Research.
+Make sure the destination has enough space for the download and any extracted files. If you need more capacity, see [Request More Storage](scistor.qmd#request-more-storage).
 
 ## Prepare the Transfer in SURFfilesender
 
