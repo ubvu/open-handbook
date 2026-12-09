@@ -10,7 +10,73 @@
 <atom:link href="https://ubvu.github.io/open-handbook/blog.xml" rel="self" type="application/rss+xml"/>
 <description>A place for all things open research at VU Amsterdam.</description>
 <generator>quarto-1.11.9</generator>
-<lastBuildDate>Wed, 02 Sep 2026 00:00:00 GMT</lastBuildDate>
+<lastBuildDate>Tue, 17 Nov 2026 00:00:00 GMT</lastBuildDate>
+<item>
+  <title>9th Handbook Hackathon</title>
+  <dc:creator>Elisa Rodenburg</dc:creator>
+  <dc:creator>Jolien Scholten</dc:creator>
+  <dc:creator>Peter Vos</dc:creator>
+  <dc:creator>Morgan Taylor Peterson</dc:creator>
+  <dc:creator>Dania Dukmak</dc:creator>
+  <dc:creator>Dimitri Unger</dc:creator>
+  <dc:creator>Irene Martorelli</dc:creator>
+  <dc:creator>Kirianne Goossen</dc:creator>
+  <dc:creator>Diógenes Cruz de Arcelino</dc:creator>
+  <dc:creator>Lucy O&#39; Shea</dc:creator>
+  <dc:creator>Elena Stroiu</dc:creator>
+  <dc:creator>Janna Toebosch</dc:creator>
+  <link>https://ubvu.github.io/open-handbook/blog/2026-11-17hackathon.html</link>
+  <description><![CDATA[ 
+<div class="handbook-title">Research Support Handbook</div>
+
+
+
+
+<p>On November 17, 2026, all authors participated in the ninth hackathon for the Research Support Handbook. For this hackathon, we mostly worked on <strong>Tools documentation</strong>, but completed a few other updates as well.</p>
+<section id="overview-of-results" class="level2">
+<h2 class="anchored" data-anchor-id="overview-of-results">Overview of results</h2>
+<p>With respect to tools, we did the following:</p>
+<ul>
+<li>We updated the OSF information to align it with current developments at OSF, namely the termination of OSF Projects</li>
+<li>We added termination information for a number of tools (SciStor and SciCloud), more will follow</li>
+<li>The Qualtrics documentation has been restructured so that it better aligns with documentation about the other tools</li>
+<li>We updated the list of ADA maintainers</li>
+<li>We updated some SciSure information</li>
+<li>We removed information about winscp from the Yoda documentation</li>
+<li>We’re working on a compute guide, this will be published soon</li>
+</ul>
+<p>We <a href="https://github.com/ubvu/open-handbook/pull/976" target="_blank">checked external links</a> and found a number of broken ones, which have all been repaired now.</p>
+<p>Some other stuff we worked on:</p>
+<ul>
+<li>The Data Horror Stories, which used to be on the VU website, have been transferred to the Research Support Handbook. You can now find them in the footer of the website. If you need an example to showcase the importance of good data management practices, you can use those.</li>
+<li>We used to have a reference to the GHOST Collective (the group of people working on serious games for Open Science) in the footer, but this information is now included in the <a href="https://rdm.vu.nl/trainings.html#ghost-collective" target="_blank">trainings overview</a></li>
+<li>We updated the policies page with the new VU Strategy (2026-2030) and the VU Research Strategy (2023-2033)</li>
+</ul>
+</section>
+<section id="hackathon-issues-and-pull-requests" class="level2">
+<h2 class="anchored" data-anchor-id="hackathon-issues-and-pull-requests">Hackathon Issues and Pull Requests</h2>
+<ul>
+<li>Qualtrics updates: <a href="https://github.com/ubvu/open-handbook/pull/956" target="_blank">PR 956</a></li>
+<li>Data Horror Stories and GHOST collective: <a href="https://github.com/ubvu/open-handbook/issues/751" target="_blank">Issue 751</a>, <a href="https://github.com/ubvu/open-handbook/pull/959" target="_blank">PR 959</a></li>
+<li>Update ADA maintainers: <a href="https://github.com/ubvu/open-handbook/pull/963" target="_blank">PR 963</a></li>
+<li>SciStor termination page: <a href="https://github.com/ubvu/open-handbook/pull/967" target="_blank">PR 967</a></li>
+<li>OSF update: <a href="https://github.com/ubvu/open-handbook/pull/968" target="_blank">PR 968</a>; remove OSF from Data Storage topic in <a href="https://github.com/ubvu/open-handbook/pull/982" target="_blank">PR 982</a></li>
+<li>SciCloud termination page: <a href="https://github.com/ubvu/open-handbook/pull/969" target="_blank">PR 969</a></li>
+<li>SciSure update: <a href="https://github.com/ubvu/open-handbook/pull/971/changes" target="_blank">PR 971</a></li>
+<li>Update policies guide: <a href="https://github.com/ubvu/open-handbook/pull/972" target="_blank">PR 972</a></li>
+<li>Broken link fixes: <a href="https://github.com/ubvu/open-handbook/issues/961" target="_blank">Issue 961</a>, <a href="https://github.com/ubvu/open-handbook/pull/976" target="_blank">PR 976</a></li>
+<li>Remove winscp from Yoda documentation: <a href="https://github.com/ubvu/open-handbook/issues/960" target="_blank">Issue 960</a>, <a href="https://github.com/ubvu/open-handbook/pull/977" target="_blank">PR 977</a></li>
+</ul>
+
+
+</section>
+
+ ]]></description>
+  <category>Handbook</category>
+  <category>Hackathon</category>
+  <guid>https://ubvu.github.io/open-handbook/blog/2026-11-17hackathon.html</guid>
+  <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
+</item>
 <item>
   <title>Data Storage Finder and Data Classification Tool unavailable</title>
   <dc:creator>Jolien Scholten</dc:creator>
