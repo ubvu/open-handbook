@@ -29,16 +29,17 @@ For example, a Computer Science project within the Faculty of Sciences would be 
 
 SciStor provides point-in-time snapshots of stored data at no additional cost. Snapshots enable file versioning and recovery without requiring separate backup infrastructure.
 
+All SciStor users receive the following snapshot and retention policies by default:
+
 | Frequency | Retention period |
 |-----------|-----------------|
 | Daily     | 1 week          |
 | Weekly    | 4 weeks         |
+| Monthly   | 3 months        |
 
-The [Data Recovery page](snapshots-data-recovery.qmd) explains how you can restore data from the snaphots yourself.
+Monthly snapshots are retained for at least 3 months, providing a three-month recovery window for data captured in those snapshots. Daily and weekly snapshots provide more frequent recovery points for recent changes, while monthly snapshots allow you to recover older data.
 
-::: {.callout-note}
-Upon deletion of a file, the corresponding snapshot will continue to consume storage space until the snapshot retention period expires. Storage capacity is not immediately reclaimed following deletion.
-:::
+The [Data Recovery page](snapshots-data-recovery.qmd) explains how you can restore data from the snapshots yourself.
 
 ### Failover System
 
@@ -48,7 +49,11 @@ In the event of a major infrastructure incident, the secondary node ensures data
 
 ## Project Folder Structure
 
-Access control in SciStor is organised across two levels.
+SciStor supports regular project folders and project folders for lab equipment.
+
+### Regular Project Folders
+
+Access control for regular project folders is organised across two levels.
 
 **Level 0 — Main Folder** is automatically provisioned for all users with read-only permissions. This ensures that all team members can locate and navigate to the Project Folder.
 
@@ -59,7 +64,7 @@ Access control in SciStor is organised across two levels.
 | R          | Read-only access      |
 | RW         | Read and write access |
 
-### Example Structure
+#### Example Structure
 
 ```
 /BETA-CS-PROJECT1/        [RW: Root;   R: vunet1, ..., vunetN]
@@ -69,4 +74,31 @@ Access control in SciStor is organised across two levels.
 └── results/              [RW: vunet1, ..., vunetN;   R: —]
 ```
 
+### Lab Equipment Project Folders
+
+When requesting a project folder for lab equipment, enter the names of the lab instruments. Each instrument gets its own folder containing three standard subfolders: `Raw_data`, `Processed_data`, and `Upload`.
+
+Access control is organised across three levels:
+
+- **Level 0 — Main Folder:** read-only access for authorised users to navigate to the instrument folders.
+- **Level 1 — Instrument Folders:** read-only access for authorised users to navigate to each instrument's subfolders.
+- **Level 2 — Data Subfolders:** separate read-only (R) and read-write (RW) permissions can be assigned for each instrument's `Raw_data`, `Processed_data`, and `Upload` folders.
+
+The project owner and administrators automatically receive read-only access to the main folder and instrument folders, and read-write access to all three data subfolders for each instrument.
+
+#### Example Lab Structure
+
+```text
+/BETA-CS-LAB1/            [R]
+├── microscope/          [R]
+│   ├── Raw_data/        [R or RW per user]
+│   ├── Processed_data/  [R or RW per user]
+│   └── Upload/          [R or RW per user]
+└── spectrometer/        [R]
+    ├── Raw_data/        [R or RW per user]
+    ├── Processed_data/  [R or RW per user]
+    └── Upload/          [R or RW per user]
+```
+
+The instrument names above are examples; the three subfolder names are standard for every instrument.
 
