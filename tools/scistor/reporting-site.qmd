@@ -1,0 +1,79 @@
+---
+title: SciStor Reporting Site
+categories: []
+description: 'How to access the SciStor reporting site to view your storage data usage.'
+---
+
+## Overview
+
+The [SciStor reporting site](https://scistor-reporting.labs.vu.nl) provides insights into your project folder's storage usage and sub-directories. This guide will walk you through accessing the dashboard, navigating the interface, and downloading data reports.
+
+
+## Accessing the Dashboard
+
+To access the SciStor reporting site, you must be on the campus network.
+
+### Prerequisites
+
+- An active connection via **eduVPN** or connecting from campus.
+- Your **VUnet ID** and password.
+
+::: {.callout-note}
+If you are not connected to eduVPN or on campus, the reporting site will not load. Ensure your VPN is active before proceeding.
+:::
+
+### Login Steps
+
+1. Connect to **eduVPN**.
+2. Navigate to the [SciStor reporting site](https://scistor-reporting.labs.vu.nl).
+3. When prompted, log in using your **VUnet ID** and password.
+   
+   ![Access with VUnet ID](/public/tools/scistor/access.png)
+
+::: {.callout-warning}
+**No Access or Missing Data?**
+If you try to log in but receive an access error, or if you can log in but cannot see any of your data on the dashboard, please get in touch with the [ITvO team](https://rdm.vu.nl/topics/itvo.html#contact) so they can verify your permissions.
+:::
+
+
+## Navigating the Dashboard
+
+Once logged in, you will see the main dashboard home page.
+
+1. **Home View**: This gives you a high-level overview of your storage metrics, top directory and sub-directories. The following metrics are available for your project folder:
+   - **Size**: the total allocated size of the project folder.
+   - **Usage**: the amount of storage currently in use.
+   - **Snapshot**: the storage used by snapshots.
+
+   For sub-directories, the dashboard shows the **last datapoint of usage**.
+
+   ![Grafana Home Screen](/public/tools/scistor/home.png)
+
+2. **Switching Project Folders (Organizations)**:
+   Each project folder has its own organization (Org) on the reporting site. If you are part of multiple projects, use the organization dropdown menu to switch to another project folder and view its storage usage.
+   
+   ![Select Another Project Folder](/public/tools/scistor/select-another-folder.png)
+
+::: {.callout-note}
+**Data Synchronization**
+Please note that upon the creation of a new sub-directory or a new project folder, the updates are not immediate. The changes will be visible on the reporting dashboard by the next day.
+:::
+
+
+## Exporting Data (CSV)
+
+If you need to analyze your storage data externally or keep records for your own administration, you can download the data from any dashboard panel as a CSV file. This site will only show data from the last 30 days.
+
+1. **Locate the panel** containing the data you want to export.
+2. Click the **menu icon** (three dots) on the panel, and navigate to the options to inspect the data.
+   
+   ![Explanation Download CSV](/public/tools/scistor/explantion-download-csv.png)
+
+3. Follow the on-screen options to **Download CSV** to save the file directly to your computer.
+   
+   ![Explanation Download CSV Step 2](/public/tools/scistor/explanation-download-csv2.png)
+
+
+## Still Need Help?
+
+Contact the [IT for Research (ITvO) team](https://rdm.vu.nl/topics/itvo.html#contact).
