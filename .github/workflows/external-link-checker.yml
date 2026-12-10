@@ -5,9 +5,11 @@ on:
     branches:
       - main
 
+permissions:
+  pull-requests: write
+
 jobs:
   check-links:
-    if: github.event.pull_request.head.repo.owner.login == github.event.pull_request.base.repo.owner.login
     runs-on: ubuntu-latest
 
     steps:
@@ -31,6 +33,6 @@ jobs:
 
       - name: Comment PR
         if: steps.changed-files.outputs.any_changed == 'true'
-        uses: thollander/actions-comment-pull-request@v2
+        uses: marocchino/sticky-pull-request-comment@v3
         with:
-          filePath: ./lychee/out.md
+          path: ./lychee/out.md
