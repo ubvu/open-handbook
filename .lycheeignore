@@ -1,0 +1,63 @@
+# URLs that lychee reports as broken but that work in a browser
+# (bot protection, rate limiting, login walls, ...).
+# Lychee reads this file automatically when it runs from the repository root.
+#
+# One regular expression per line, matched against the full URL.
+# Escape dots and anchor where useful, e.g.:
+#   ^https://www\.example\.org/some/page
+# Add a comment above each entry saying why it is excluded.
+
+# Excluded since the PR link checker was set up
+doi\.org
+data\.4tu\.nl
+isbn\.org
+
+# Added 2026/12/07
+# 403
+^https://github\.com/signup
+^https://askubuntu\.com/questions/20414/find-and-replace-text-within-a-file-using-commands
+^https://capitalizemytitle\.com/style/APA/
+^https://towardsdatascience\.com/documenting-python-code-with-sphinx-554e1d6c4f6d
+
+# Bot protection
+# SURF wiki: Anubis challenge (401) for every non-browser client
+^https://servicedesk\.surf\.nl/wiki/
+# Cloudflare challenge (403)
+^https://research\.vu\.nl/
+^https://support\.elabnext\.com/
+^https://www\.iso\.org/
+^https://guides\.ithenticate\.com/
+# Akamai "Access Denied" (403)
+^https://nl\.mathworks\.com/
+# Other bot protection
+^https://academic\.oup\.com/gigascience
+^https://scitation\.aip\.org/content/aip/journal/jpcrd/browse
+# 403 for lychee's own user agent
+^https://learn\.qualtrics\.com/
+^https://danstraining\.moodlecloud\.com/
+
+# Login walls (401 / redirect to sign-in)
+^https://forms\.gle/
+^https://data\.yoda\.vu\.nl/
+^https://www\.scopus\.com/
+^https://vunl\.sharepoint\.com/
+
+# Not accessible outside campus
+^https://one\.labs\.vu\.nl/
+^https://download\.vu\.nl/
+
+
+# ----- NOT LISTED IN THE ISSUE -----
+# The monthly link check lists every URL skipped by a pattern above this line in its
+# issue, so an editor can try them by hand. Patterns below this line are skipped too,
+# but left out of that list.
+
+# This repository's own pull requests, issues and contributor pages
+github\.com/ubvu/open-handbook
+
+# Dummy, placeholder or API URLs used as examples in code, not as links
+^https://github\.com/repository/your_code
+^http://proxy\.labs\.vu\.nl:8080
+^https://filesender\.surf\.nl/rest\.php
+%GOCMD_VER%
+^docker://

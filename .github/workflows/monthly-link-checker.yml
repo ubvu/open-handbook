@@ -1,0 +1,129 @@
+name: Monthly External Link Check
+
+on:
+  schedule:
+    # 06:00 UTC on the first day of every month
+    - cron: "0 6 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  link-check:
+    runs-on: ubuntu-latest
+    env:
+      ISSUE_LABEL: broken-links
+      ISSUE_TITLE: "Broken external links"
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+
+      # URLs listed in .lycheeignore (repo root) are skipped automatically.
+      - name: Check links with lychee
+        id: lychee
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: >-
+            --no-progress
+            --max-retries 3
+            --retry-wait-time 5
+            --timeout 30
+            --host-concurrency 2
+            --host-request-interval 500ms
+            --accept '100..=103,200..=299,429'
+            --scheme https
+            --scheme http
+            --exclude-path _site
+            --exclude-path node_modules
+            './**/*.qmd'
+          format: json
+          output: ./lychee/out.json
+          fail: false
+          jobSummary: false
+
+      - name: Build issue body
+        id: body
+        env:
+          REPO_URL: ${{ github.server_url }}/${{ github.repository }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          SHA: ${{ github.sha }}
+        run: |
+          count=$(jq '[.error_map[]?[]] | length' lychee/out.json)
+          echo "count=$count" >> "$GITHUB_OUTPUT"
+          [ "$count" -eq 0 ] && exit 0
+
+          {
+            echo "The [monthly link check]($RUN_URL) found **$count** broken external link(s)."
+            echo
+            echo "Tick a box once the link is fixed. If a link actually works (lychee gets blocked or rate-limited,"
+            echo "for example), add a pattern for it to [\`.lycheeignore\`]($REPO_URL/blob/main/.lycheeignore) so future checks skip it."
+            echo
+            jq -r --arg repo "$REPO_URL" --arg sha "$SHA" '
+              .error_map | to_entries | sort_by(.key)[] |
+              (.key | ltrimstr("./")) as $file |
+              "### [\($file)](\($repo)/blob/\($sha)/\($file))",
+              "",
+              (.value | sort_by(.span.line // 0)[] |
+                "- [ ] <\(.url)> — \(.status.text // .status | tostring)" +
+                (if .span.line then " ([line \(.span.line)](\($repo)/blob/\($sha)/\($file)#L\(.span.line)))" else "" end)),
+              ""
+            ' lychee/out.json
+
+            # URLs skipped because they match a pattern in .lycheeignore, so an editor can
+            # check them by hand. lychee does not say which exclude rule skipped a URL, so
+            # match the excluded URLs against the .lycheeignore patterns here. Only the
+            # patterns above the "NOT LISTED IN THE ISSUE" line count.
+            skipped=$(jq -r --rawfile ignore .lycheeignore '
+              ($ignore | split("NOT LISTED IN THE ISSUE")[0]
+                | split("\n") | map(sub("^\\s+|\\s+$"; "g"))
+                | map(select(length > 0 and (startswith("#") | not)))) as $patterns |
+              [.excluded_map[]?[] | .url
+                | select(. as $u | any($patterns[]; . as $p | $u | test($p)))]
+              | unique[] | "- <\(.)>"
+            ' lychee/out.json)
+            if [ -n "$skipped" ]; then
+              echo "## Skipped links"
+              echo
+              echo "These links match a pattern in [\`.lycheeignore\`]($REPO_URL/blob/main/.lycheeignore), so lychee did not check them."
+              echo "Open them in a browser now and then to make sure they still work."
+              echo
+              echo "$skipped"
+            fi
+          } > issue.md
+
+          # GitHub rejects issue bodies over 65536 characters
+          if [ "$(wc -c < issue.md)" -gt 65000 ]; then
+            head -c 64000 issue.md | sed '$d' > issue.tmp
+            printf '\n\n_List truncated: see the [workflow run](%s) for the full report._\n' "$RUN_URL" >> issue.tmp
+            mv issue.tmp issue.md
+          fi
+
+      - name: Create or update issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          COUNT: ${{ steps.body.outputs.count }}
+        run: |
+          existing=$(gh issue list --label "$ISSUE_LABEL" --state open --json number --jq '.[0].number // empty')
+
+          if [ "$COUNT" -eq 0 ]; then
+            echo "No broken links found."
+            if [ -n "$existing" ]; then
+              gh issue close "$existing" --comment "The latest link check found no broken links. Closing."
+            fi
+            exit 0
+          fi
+
+          gh label create "$ISSUE_LABEL" --color d73a4a --description "Broken external links found by lychee" --force
+          # Create the QA label only if it is missing; leave an existing one as it is
+          gh label list --search QA --limit 100 --json name --jq '.[].name' | grep -qx QA || gh label create QA
+
+          if [ -n "$existing" ]; then
+            gh issue edit "$existing" --body-file issue.md --add-label QA
+            gh issue comment "$existing" --body "Updated with the results of the $(date -u +%Y-%m-%d) link check: $COUNT broken link(s)."
+          else
+            gh issue create --title "$ISSUE_TITLE" --label "$ISSUE_LABEL" --label QA --body-file issue.md
+          fi
