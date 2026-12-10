@@ -4,20 +4,20 @@ categories: []
 ---
 
 ## Encrypting your data using Cryptomator
-You can work with your data locally and offline, and synchronize data stored on Research Drive with your computer using Nextcloud.  To get started, [install Nexcloud](https://nextcloud.com/install/#desktop-files) and follow the instruction to [set up your NextCloud environment](https://servicedesk.surf.nl/wiki/spaces/WIKI/pages/117178931/RD+Getting+the+Nextcloud+desktop+app).
+You can work with your data locally and offline, and synchronise data stored on Research Drive with your computer using Nextcloud.  To get started, [install Nextcloud](https://nextcloud.com/install/#desktop-files) and follow the instruction to [set up your Nextcloud environment](https://servicedesk.surf.nl/wiki/spaces/WIKI/pages/117178931/RD+Getting+the+Nextcloud+desktop+app).
 
 If you need to work offline with privacy-sensitive data, you may be required to encrypt it. An easy way to do this is to use the free tool Cryptomator.
 
 Cryptomator is available for Windows, MacOS and Linux. 
 
-If you are unsure whether you need to use encryption please contact your [privacy champion](https://vu.nl/en/employee/policy-and-organisation/privacy-champions-information).
+If you are unsure whether you need to use encryption please contact your [privacy champion](https://vu.nl/en/employee/policy-and-organisation/privacy-champions-information). It is also always good to contact a [data steward](https://vu.nl/en/employee/research-data-support/contact-your-data-steward) or the [RDM Support Desk](mailto:rdm@vu.nl) to ask for advice about using encryption. While encryption is a useful data security measure, it carries with it heighthened risks for data loss. Only use it when you absolutely _need_ to and make sure that you organise excellent password and recovery key management. Also note that encryption makes data analysis with software tools more complicated. Discuss with your data steward or the RDM Support Desk in advance which data you will encrypt and at what point in the research.
 
 ## Using Cryptomator
 Download and install [Nextcloud](https://nextcloud.com/install/#desktop-files).
 
 You can follow the instructions to [set up your NextCloud environment](https://servicedesk.surf.nl/wiki/spaces/WIKI/pages/117178931/RD+Getting+the+Nextcloud+desktop+app).
 
-When you set up the program it will ask you the name of the server to connect to. Here you have to use the VU RD environment url: https://vu.data.surf.nl/. 
+When you set up the program it will ask you the name of the server to connect to. Here you have to use the VU RD environment url: `https://vu.data.surf.nl`. 
 
 
 ## Install Cryptomator
@@ -36,7 +36,7 @@ Download and install from the [Cryptomator](https://cryptomator.org/) site.
 
 ![Cryptomator folder](/public/tools/researchdrive/Location-choice.png)
 
-4. Enter your password
+4. Enter a password
 
 ![Enter password](/public/tools/researchdrive/Choose-passphrase-RK.png)
 
@@ -58,6 +58,6 @@ Click on the name of your vault in the left column and enter your password.
 
 8. Cryptomator Virtual Drive
 
-When you doubleclick the new folder you will be asked for the password. Enter the correct password and the folder will be opened a virtual drive. You can now work within the vault as with a normal folder.
+When you double click the new folder you will be asked for the password. Enter the correct password and the folder will be opened a virtual drive. You can now work within the vault as with a normal folder.
 
 ![Cyrptomator virtual drive](/public/tools/researchdrive/drive-location.png)
