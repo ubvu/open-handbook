@@ -31,8 +31,14 @@ jobs:
           format: markdown
           jobSummary: true
 
+      # Also comment when lychee found broken links (its step then fails).
+      # PRs from forks get a read-only token and cannot comment; for those
+      # the results are only in the job summary of the run.
       - name: Comment PR
-        if: steps.changed-files.outputs.any_changed == 'true'
+        if: >-
+          !cancelled()
+          && steps.changed-files.outputs.any_changed == 'true'
+          && github.event.pull_request.head.repo.full_name == github.repository
         uses: marocchino/sticky-pull-request-comment@v3
         with:
           path: ./lychee/out.md
