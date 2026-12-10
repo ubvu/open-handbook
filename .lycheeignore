@@ -46,6 +46,8 @@ isbn\.org
 ^https://one\.labs\.vu\.nl/
 ^https://download\.vu\.nl/
 
+# VU HPC Course page loads in a browser; lychee reported 404 on 2026/12/10
+^https://vu\.nl/en/education/phd-courses/hpc-course$
 
 # ----- NOT LISTED IN THE ISSUE -----
 # The monthly link check lists every URL skipped by a pattern above this line in its
