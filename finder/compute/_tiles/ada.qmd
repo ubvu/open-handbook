@@ -1,0 +1,37 @@
+---
+title: ADA HPC
+filter:
+  type: ["hpc"]
+  software: ["g", "cli", "i", "c"]
+  hardware: ["g", "s", "data"]
+  scistor: ["y"]
+  resources: ["l", "m", "h"]
+  classification: ["n"]
+---
+
+> Typical tasks: Data Transformation, Data Analysis.
+
+[ADA](/tools/ada/index.qmd) is the compute cluster hosted on campus by IT for Research. 
+
+<!--more-->
+
+All VU researchers can get an [account](/tools/ada/cost_access.qmd). The cluster has fast access to your data on SciStor. Access is mainly through the command-line, so some CLI skills are needed. A limited amount of GUI tools is available via [Open OnDemand](/tools/ada/open-ondemand.qmd).
+
+There are only limited resources available, although you can [buy hardware](/tools/ada/dedicated-nodes.qmd) for your research group.
+
+::: {.table header-rows=0}
+|  |  | 
+| ---: | :--- |
+| **Costs** | No direct costs to researchers. |
+| **Performance and scalability** | The amount of resources available to the general queue is limited. Consider buying [dedicated nodes](/tools/ada/dedicated-nodes.qmd) for your group. | 
+| **GPU** | There is a limited amount of GPU resources available. |
+| **Destop and GUI applications** | The main way to work with HPC is via scipting with Python, R, Julia, etc. Some applications with a web interface are available via [Open OnDemand](/tools/ada/open-ondemand.qmd). |
+| **Hosting web or other server applications** | - |
+| **Availability** | 24/7 - Jobs are placed in a queue and run when resources are available. |
+| **Installing software** | A lot of software modules come pre-installed. You can run containers for bespoke software stacks. [More information](/tools/ada/software.qmd) | 
+| **Skills Needed** | Coding, and some Linux Command-line skills. [Courses are available](/tools/ada/hpc-training.qmd) to get started. |
+| **Location** | VU Campus (NL) |
+| **Storage** | ADA is directly connected to [SciStor](/tools/scistor/index.qmd). Tools are installed to be able to  transfer data from [Yoda](/tools/ada/yoda.qmd) and Research Drive. |
+| **Data classification** | Low (IT for Research is working on making ADA suitable for High). |
+| **Requesting access** | Via a [form on ServiceNow](/tools/ada/cost_access.qmd#how-to-request-access). | 
+:::
