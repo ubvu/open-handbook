@@ -1,0 +1,32 @@
+website:
+  sidebar:
+    - id: sb-rap
+      collapse-level: 4
+      contents:
+      # Title that shows up at the top of the sidebar
+        - section: RAP
+          href: tools/rap/index.qmd
+          contents:
+          - href: tools/rap/index.qmd # Mandatory, start page 
+            text: What is RAP?
+          # Always use paths relative to the root of the site.
+          - tools/rap/cost_access.qmd # Mandatory
+          - tools/rap/contact_support.qmd # Mandatoty
+          - tools/rap/quick_start.qmd # Mandatory
+          - tools/rap/faq.qmd # Optional, delete if not necessary
+          - section: Documentation # Optional, delete section + contents if there are none
+            contents: # Add additional documentation pages here. Subsections are possible
+              - tools/rap/introduction.qmd
+              - section: Project manual
+                contents:
+                - tools/rap/homepage_project.qmd
+                - tools/rap/project_information.qmd
+                - tools/rap/project_journey.qmd
+                - tools/rap/version_status.qmd
+              - section: Review manual
+                contents:
+                - tools/rap/assignment_group.qmd
+                - tools/rap/homepage_support.qmd
+                - tools/rap/ad_hoc_tasks.qmd
+                - tools/rap/review_documents.qmd
+# Rename application and add to _quarto.yml
