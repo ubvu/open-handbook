@@ -57,6 +57,7 @@ Contributions can be anything, from reporting typo's to opening up an issue, or 
 
 
 
+
 <!-- ALL-CONTRIBUTORS-LIST:START - Do not remove or modify this section -->
 <!-- prettier-ignore-start -->
 <!-- markdownlint-disable -->
@@ -103,15 +104,21 @@ All contributions to this project are gratefully acknowledged using the [`allcon
 <a href="https://github.com/ubvu/open-handbook/commits?author=mtpeterson901">mtpeterson901</a>
 </td>
 <td align="center">
-<a href="https://github.com/Karvovskaya">
-<img src="https://avatars.githubusercontent.com/u/44666630?v=4" width="100px;" alt=""/>
+<a href="https://github.com/timveken">
+<img src="https://avatars.githubusercontent.com/u/127443807?v=4" width="100px;" alt=""/>
 </a><br>
-<a href="https://github.com/ubvu/open-handbook/commits?author=Karvovskaya">Karvovskaya</a>
+<a href="https://github.com/ubvu/open-handbook/commits?author=timveken">timveken</a>
 </td>
 </tr>
 
 
 <tr>
+<td align="center">
+<a href="https://github.com/Karvovskaya">
+<img src="https://avatars.githubusercontent.com/u/44666630?v=4" width="100px;" alt=""/>
+</a><br>
+<a href="https://github.com/ubvu/open-handbook/commits?author=Karvovskaya">Karvovskaya</a>
+</td>
 <td align="center">
 <a href="https://github.com/olindensen77">
 <img src="https://avatars.githubusercontent.com/u/188169248?v=4" width="100px;" alt=""/>
@@ -137,16 +144,10 @@ All contributions to this project are gratefully acknowledged using the [`allcon
 <a href="https://github.com/ubvu/open-handbook/commits?author=wjr-timmers">wjr-timmers</a>
 </td>
 <td align="center">
-<a href="https://github.com/timveken">
-<img src="https://avatars.githubusercontent.com/u/127443807?v=4" width="100px;" alt=""/>
+<a href="https://github.com/Sergi095">
+<img src="https://avatars.githubusercontent.com/u/90449301?v=4" width="100px;" alt=""/>
 </a><br>
-<a href="https://github.com/ubvu/open-handbook/commits?author=timveken">timveken</a>
-</td>
-<td align="center">
-<a href="https://github.com/Kostusas">
-<img src="https://avatars.githubusercontent.com/u/54437487?v=4" width="100px;" alt=""/>
-</a><br>
-<a href="https://github.com/ubvu/open-handbook/commits?author=Kostusas">Kostusas</a>
+<a href="https://github.com/ubvu/open-handbook/commits?author=Sergi095">Sergi095</a>
 </td>
 <td align="center">
 <a href="https://github.com/EStroiu">
@@ -159,16 +160,22 @@ All contributions to this project are gratefully acknowledged using the [`allcon
 
 <tr>
 <td align="center">
+<a href="https://github.com/KirianneG">
+<img src="https://avatars.githubusercontent.com/u/188169814?v=4" width="100px;" alt=""/>
+</a><br>
+<a href="https://github.com/ubvu/open-handbook/commits?author=KirianneG">KirianneG</a>
+</td>
+<td align="center">
+<a href="https://github.com/Kostusas">
+<img src="https://avatars.githubusercontent.com/u/54437487?v=4" width="100px;" alt=""/>
+</a><br>
+<a href="https://github.com/ubvu/open-handbook/commits?author=Kostusas">Kostusas</a>
+</td>
+<td align="center">
 <a href="https://github.com/jhrudey">
 <img src="https://avatars.githubusercontent.com/u/35424147?v=4" width="100px;" alt=""/>
 </a><br>
 <a href="https://github.com/ubvu/open-handbook/commits?author=jhrudey">jhrudey</a>
-</td>
-<td align="center">
-<a href="https://github.com/Alex-van-der-Jagt">
-<img src="https://avatars.githubusercontent.com/u/107620785?v=4" width="100px;" alt=""/>
-</a><br>
-<a href="https://github.com/ubvu/open-handbook/commits?author=Alex-van-der-Jagt">Alex-van-der-Jagt</a>
 </td>
 <td align="center">
 <a href="https://github.com/sreenithyaa">
@@ -177,16 +184,10 @@ All contributions to this project are gratefully acknowledged using the [`allcon
 <a href="https://github.com/ubvu/open-handbook/commits?author=sreenithyaa">sreenithyaa</a>
 </td>
 <td align="center">
-<a href="https://github.com/sllarson07">
-<img src="https://avatars.githubusercontent.com/u/172600936?v=4" width="100px;" alt=""/>
+<a href="https://github.com/Alex-van-der-Jagt">
+<img src="https://avatars.githubusercontent.com/u/107620785?v=4" width="100px;" alt=""/>
 </a><br>
-<a href="https://github.com/ubvu/open-handbook/commits?author=sllarson07">sllarson07</a>
-</td>
-<td align="center">
-<a href="https://github.com/Sergi095">
-<img src="https://avatars.githubusercontent.com/u/90449301?v=4" width="100px;" alt=""/>
-</a><br>
-<a href="https://github.com/ubvu/open-handbook/commits?author=Sergi095">Sergi095</a>
+<a href="https://github.com/ubvu/open-handbook/commits?author=Alex-van-der-Jagt">Alex-van-der-Jagt</a>
 </td>
 <td align="center">
 <a href="https://github.com/Dimitri-Unger">
@@ -195,15 +196,21 @@ All contributions to this project are gratefully acknowledged using the [`allcon
 <a href="https://github.com/ubvu/open-handbook/commits?author=Dimitri-Unger">Dimitri-Unger</a>
 </td>
 <td align="center">
-<a href="https://github.com/charliegreene9">
-<img src="https://avatars.githubusercontent.com/u/45947804?v=4" width="100px;" alt=""/>
+<a href="https://github.com/sllarson07">
+<img src="https://avatars.githubusercontent.com/u/172600936?v=4" width="100px;" alt=""/>
 </a><br>
-<a href="https://github.com/ubvu/open-handbook/commits?author=charliegreene9">charliegreene9</a>
+<a href="https://github.com/ubvu/open-handbook/commits?author=sllarson07">sllarson07</a>
 </td>
 </tr>
 
 
 <tr>
+<td align="center">
+<a href="https://github.com/charliegreene9">
+<img src="https://avatars.githubusercontent.com/u/45947804?v=4" width="100px;" alt=""/>
+</a><br>
+<a href="https://github.com/ubvu/open-handbook/commits?author=charliegreene9">charliegreene9</a>
+</td>
 <td align="center">
 <a href="https://github.com/TMHofstra">
 <img src="https://avatars.githubusercontent.com/u/171931947?v=4" width="100px;" alt=""/>
@@ -233,12 +240,6 @@ All contributions to this project are gratefully acknowledged using the [`allcon
 <img src="https://avatars.githubusercontent.com/u/211969122?v=4" width="100px;" alt=""/>
 </a><br>
 <a href="https://github.com/ubvu/open-handbook/commits?author=davor-cc">davor-cc</a>
-</td>
-<td align="center">
-<a href="https://github.com/KirianneG">
-<img src="https://avatars.githubusercontent.com/u/188169814?v=4" width="100px;" alt=""/>
-</a><br>
-<a href="https://github.com/ubvu/open-handbook/commits?author=KirianneG">KirianneG</a>
 </td>
 <td align="center">
 <a href="https://github.com/MarkBruyneel">
@@ -348,6 +349,12 @@ All contributions to this project are gratefully acknowledged using the [`allcon
 </a><br>
 <a href="https://github.com/ubvu/open-handbook/commits?author=dtk-10">dtk-10</a>
 </td>
+<td align="center">
+<a href="https://github.com/Sjehd">
+<img src="https://avatars.githubusercontent.com/u/105240319?v=4" width="100px;" alt=""/>
+</a><br>
+<a href="https://github.com/ubvu/open-handbook/commits?author=Sjehd">Sjehd</a>
+</td>
 </tr>
 
 </table>
@@ -355,6 +362,7 @@ All contributions to this project are gratefully acknowledged using the [`allcon
 <!-- markdownlint-enable -->
 <!-- prettier-ignore-end -->
 <!-- ALL-CONTRIBUTORS-LIST:END -->
+
 
 
 
