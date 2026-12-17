@@ -306,6 +306,29 @@
   <pubDate>Mon, 28 Jul 2025 00:00:00 GMT</pubDate>
 </item>
 <item>
+  <title>ITvO blog</title>
+  <dc:creator>Sergio Gutierrez</dc:creator>
+  <dc:creator>Peter Vos</dc:creator>
+  <link>https://rdm.vu.nl/blog/2025-07-29itvoblog.html</link>
+  <description><![CDATA[ 
+<div class="handbook-title">Research Support Handbook</div>
+
+
+
+
+<section id="first-itvo-blog" class="level2">
+<h2 class="anchored" data-anchor-id="first-itvo-blog">First ITvO Blog</h2>
+<p>From now on the <a href="../topics/itvo.html">ITvO (IT for Research)</a> team will be using the Handbook Blog for sharing news, updates, and important announcements related to <a href="../tools/scicloud/index.html">SciCloud</a>, <a href="../tools/ada/index.html">ADA HPC</a>, <a href="../tools/scistor/index.html">SciStor</a>, and other services provided by ITvO. Here you will find information about new features, scheduled maintenance, service improvements. Stay tuned for the latest developments and insights from the ITvO team.</p>
+
+
+</section>
+
+ ]]></description>
+  <category>IT for Research</category>
+  <guid>https://rdm.vu.nl/blog/2025-07-29itvoblog.html</guid>
+  <pubDate>Thu, 24 Jul 2025 00:00:00 GMT</pubDate>
+</item>
+<item>
   <title>Sixth Handbook Hackathon</title>
   <dc:creator>Emily Barabas</dc:creator>
   <dc:creator>Diógenes Cruz de Arcelino</dc:creator>
@@ -393,29 +416,6 @@
   <pubDate>Thu, 24 Jul 2025 00:00:00 GMT</pubDate>
 </item>
 <item>
-  <title>ITvO blog</title>
-  <dc:creator>Sergio Gutierrez</dc:creator>
-  <dc:creator>Peter Vos</dc:creator>
-  <link>https://rdm.vu.nl/blog/2025-07-29itvoblog.html</link>
-  <description><![CDATA[ 
-<div class="handbook-title">Research Support Handbook</div>
-
-
-
-
-<section id="first-itvo-blog" class="level2">
-<h2 class="anchored" data-anchor-id="first-itvo-blog">First ITvO Blog</h2>
-<p>From now on the <a href="../topics/itvo.html">ITvO (IT for Research)</a> team will be using the Handbook Blog for sharing news, updates, and important announcements related to <a href="../tools/scicloud/index.html">SciCloud</a>, <a href="../tools/ada/index.html">ADA HPC</a>, <a href="../tools/scistor/index.html">SciStor</a>, and other services provided by ITvO. Here you will find information about new features, scheduled maintenance, service improvements. Stay tuned for the latest developments and insights from the ITvO team.</p>
-
-
-</section>
-
- ]]></description>
-  <category>IT for Research</category>
-  <guid>https://rdm.vu.nl/blog/2025-07-29itvoblog.html</guid>
-  <pubDate>Thu, 24 Jul 2025 00:00:00 GMT</pubDate>
-</item>
-<item>
   <title>How to embed handbook pages using iframes</title>
   <dc:creator>Chris Hartgerink</dc:creator>
   <dc:creator>Elisa Rodenburg</dc:creator>
@@ -444,7 +444,7 @@
 </figure>
 </div>
 <ol start="3" type="1">
-<li>Go to your browser’s navigation bar and copy the new link (<code>https://rdm.vu.nl/topics/dataversenl.html#how-to-request-access</code>)</li>
+<li>Go to your browser’s navigation bar and copy the new link (<code>https://rdm.vu.nl/tools/dataversenl/cost_access.html#getting-access</code>)</li>
 </ol>
 <p>This link is all you need to anchor the embedding itself, which we explain in the section How to embed.</p>
 </section>
@@ -464,7 +464,7 @@ font-style: inherit;">    src</span><span class="op" style="color: #5E5E5E;
 background-color: null;
 font-style: inherit;">=</span><span class="st" style="color: #20794D;
 background-color: null;
-font-style: inherit;">"https://rdm.vu.nl/topics/dataversenl.html#how-to-request-access"</span></span>
+font-style: inherit;">"https://rdm.vu.nl/tools/dataversenl/cost_access.html#getting-access"</span></span>
 <span id="cb1-3"><span class="ot" style="color: #003B4F;
 background-color: null;
 font-style: inherit;">    title</span><span class="op" style="color: #5E5E5E;
@@ -511,7 +511,7 @@ font-style: inherit;">iframe</span><span class="dt" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">&gt;</span></span></code></pre></div></div>
 <p>You can switch out the link, title, and other attributes to your liking – we include some styling options here to get started. You can copy-paste this into any handbook page directly or into any HTML editor:</p>
-<iframe src="https://rdm.vu.nl/topics/dataversenl.html#how-to-request-access" title="How to request access to DataverseNL" width="100%" height="300px" loading="lazy" style="border: solid 1px #0080c9; overflow: hidden;">
+<iframe src="https://rdm.vu.nl/tools/dataversenl/cost_access.html#getting-access" title="How to request access to DataverseNL" width="100%" height="300px" loading="lazy" style="border: solid 1px #0080c9; overflow: hidden;">
 </iframe>
 <p>You can find the <a href="https://github.com/ubvu/open-handbook/blob/main/blog/2025-05-15embed-iframe.qmd#L43" target="_blank">detailed code on how this page embeds the content, on GitHub</a>, from line 43.</p>
 <p>Thanks for reading and good luck creating your own embeds of the Research Support Handbook across VU Amsterdam pages 😊 If you have questions or it does not work and you don’t understand why, please <a href="rdm@vu.nl">contact the RDM Support Desk</a> and one of the editors will try to help you.</p>
@@ -544,7 +544,7 @@ font-style: inherit;">&gt;</span></span></code></pre></div></div>
 <p>Irene helped us to revise the metadata topic.</p>
 <p>Tycho is working on a page for ORCID, the <a href="vu.nl/orcid">ORCID Libguide page</a> will be adjusted to redirect to the handbook.</p>
 <p>Lena was working on a data backup topic, trying to make it generic and applicable to multiple tools.</p>
-<p>We had a discussion of an overview page. New colleagues also within support miss an overview of the services available. There are many pages that give some ideas: <a href="https://vu.nl/en/about-vu/divisions/university-library/more-about/rdm-tools" target="_blank">the RDS portal on Tools</a>, the <a href="https://deploy-preview-274--ubvu-open-handbook.netlify.app/guides/data-lifecycle" target="_blank">guide on available services</a> and <a href="https://vu.nl/en/research/portal/research-impact-support-portal" target="_blank">RISP</a> - but all these overviews have diverse struggles so we are still looking for a good way of doing it.</p>
+<p>We had a discussion of an overview page. New colleagues also within support miss an overview of the services available. There are many pages that give some ideas: <a href="https://vu.nl/en/about-vu/divisions/university-library/more-about/rdm-tools" target="_blank">the RDS portal on Tools</a>, the <a href="../guides/data-lifecycle.html">guide on available services</a> and <a href="https://vu.nl/en/research/portal/research-impact-support-portal" target="_blank">RISP</a> - but all these overviews have diverse struggles so we are still looking for a good way of doing it.</p>
 <p>ITvO colleagues noticed that they miss an official VU page which gives a summary of what ITvO is and does.</p>
 <p>Question that came up: how to add new contributors? Do they need access rights? Do they work with forks or branches?</p>
 <section id="hackathon-issues" class="level2">
@@ -759,7 +759,7 @@ Bres, Ewa Elizabeth, and Christian Bittner. 2024. <em><span class="nocase">A col
 
 <p>On September 5th, 2024, all authors participated in the second hackathon for the Research Support Handbook. For this hackathon, we focused on quality assurance. Quality assurance is crucial in ensuring that all parties at VU Amsterdam feel confident adopting this evolving, community-led resource as an official university page. Our goal is to migrate the handbook to rdm.vu.nl in the near future, which requires us to everything is in tip-top shape.</p>
 <p>Collectively, we proofread the migrated LibGuide pages. The result of this are seven GitHub issues and nine pull requests for revisions. These include <a href="https://github.com/ubvu/open-handbook/issues/125" target="_blank">making sure all images are migrated into the handbook</a>, <a href="https://github.com/ubvu/open-handbook/issues/124" target="_blank">ensuring appropriate page titles</a>, and <a href="https://github.com/ubvu/open-handbook/issues/131" target="_blank">refining the contribution guide</a>.</p>
-<p>During the hackathon, we observed a lot of links in <a href="https://libguides.vu.nl/rdm" target="_blank">the old LibGuide resource</a>, are broken. We did some much needed maintenance work during the hackathon, given that the Research Support Handbook will replace the LibGuide resource. We identified broken links and replaced them where possible. There is a need to make this a less manual process in the future and will seek out automations to help us maintain the links moving forward. Additionally, there are many internal links that need updating, changing from LibGuide URLs to GitHub pages. We also discovered several links accessible only with university credentials, which we believe detract from the user experience; these links will require special labeling and contextualization.</p>
+<p>During the hackathon, we observed a lot of links in the old LibGuide resource, are broken. We did some much needed maintenance work during the hackathon, given that the Research Support Handbook will replace the LibGuide resource. We identified broken links and replaced them where possible. There is a need to make this a less manual process in the future and will seek out automations to help us maintain the links moving forward. Additionally, there are many internal links that need updating, changing from LibGuide URLs to GitHub pages. We also discovered several links accessible only with university credentials, which we believe detract from the user experience; these links will require special labeling and contextualization.</p>
 <p>The general sentiment at the end of the hackathon is that there is still lots of work to do. The community standards are manifesting themselves, and it is clear that pathways need more work to be production ready. These discussions surfaced a wish to have more frequent hackathons at this time, until the standards are set and the included content is ready for rdm.vu.nl.</p>
 <section id="hackathon-issues" class="level2">
 <h2 class="anchored" data-anchor-id="hackathon-issues">Hackathon Issues</h2>

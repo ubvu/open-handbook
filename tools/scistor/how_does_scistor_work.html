@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="dcterms.date" content="2026-03-05">
+<meta name="dcterms.date" content="2026-12-09">
 
 <title>How does SciStor work? – Research Support Handbook</title>
 <style>
@@ -50,7 +50,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-1db69e7fa78381001b757d3d4f14a53a.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-0c829db7d0f21f56a277549804f1fc7e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -162,7 +162,7 @@ ul.task-list li input[type="checkbox"] {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../tools/scistor/index.html">SciStor</a></li><li class="breadcrumb-item"><a href="../../tools/scistor/snapshots-data-recovery.html">Documentation</a></li><li class="breadcrumb-item"><a href="../../tools/scistor/how_does_scistor_work.html">How does SciStor work?</a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../tools/scistor/index.html">SciStor</a></li><li class="breadcrumb-item"><a href="../../tools/scistor/reporting-site.html">Documentation</a></li><li class="breadcrumb-item"><a href="../../tools/scistor/how_does_scistor_work.html">How does SciStor work?</a></li></ol></nav>
         <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
     </div>
@@ -215,6 +215,12 @@ ul.task-list li input[type="checkbox"] {
       <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth2 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="../../tools/scistor/reporting-site.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">SciStor Reporting Site</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="../../tools/scistor/snapshots-data-recovery.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Data Recovery</span></a>
   </div>
@@ -253,7 +259,8 @@ ul.task-list li input[type="checkbox"] {
   </ul></li>
   <li><a href="#project-folder-structure" id="toc-project-folder-structure" class="nav-link" data-scroll-target="#project-folder-structure">Project Folder Structure</a>
   <ul class="collapse">
-  <li><a href="#example-structure" id="toc-example-structure" class="nav-link" data-scroll-target="#example-structure">Example Structure</a></li>
+  <li><a href="#regular-project-folders" id="toc-regular-project-folders" class="nav-link" data-scroll-target="#regular-project-folders">Regular Project Folders</a></li>
+  <li><a href="#lab-equipment-project-folders" id="toc-lab-equipment-project-folders" class="nav-link" data-scroll-target="#lab-equipment-project-folders">Lab Equipment Project Folders</a></li>
   </ul></li>
   </ul>
 <div class="toc-actions"><ul><li><a href="https://github.com/ubvu/open-handbook/edit/main/tools/scistor/how_does_scistor_work.qmd" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li><li><a href="https://github.com/ubvu/open-handbook/issues/new/choose" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></nav>
@@ -262,7 +269,7 @@ ul.task-list li input[type="checkbox"] {
 <main class="content" id="quarto-document-content" tabindex="-1">
 <div class="handbook-title">Research Support Handbook</div>
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../tools/scistor/index.html">SciStor</a></li><li class="breadcrumb-item"><a href="../../tools/scistor/snapshots-data-recovery.html">Documentation</a></li><li class="breadcrumb-item"><a href="../../tools/scistor/how_does_scistor_work.html">How does SciStor work?</a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../tools/scistor/index.html">SciStor</a></li><li class="breadcrumb-item"><a href="../../tools/scistor/reporting-site.html">Documentation</a></li><li class="breadcrumb-item"><a href="../../tools/scistor/how_does_scistor_work.html">How does SciStor work?</a></li></ol></nav>
 <div class="quarto-title">
 <h1 class="title">How does SciStor work?</h1>
 </div>
@@ -275,7 +282,7 @@ ul.task-list li input[type="checkbox"] {
     <div>
     <div class="quarto-title-meta-heading">last modified</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">March 5, 2026</p>
+      <p class="date">December 9, 2026</p>
     </div>
   </div>
   
@@ -305,6 +312,7 @@ ul.task-list li input[type="checkbox"] {
 <section id="snapshots" class="level3">
 <h3 class="anchored" data-anchor-id="snapshots">Snapshots</h3>
 <p>SciStor provides point-in-time snapshots of stored data at no additional cost. Snapshots enable file versioning and recovery without requiring separate backup infrastructure.</p>
+<p>All SciStor users receive the following snapshot and retention policies by default:</p>
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -321,22 +329,14 @@ ul.task-list li input[type="checkbox"] {
 <td>Weekly</td>
 <td>4 weeks</td>
 </tr>
+<tr class="odd">
+<td>Monthly</td>
+<td>3 months</td>
+</tr>
 </tbody>
 </table>
-<p>The <a href="../../tools/scistor/snapshots-data-recovery.html">Data Recovery page</a> explains how you can restore data from the snaphots yourself.</p>
-<div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-Note
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p>Upon deletion of a file, the corresponding snapshot will continue to consume storage space until the snapshot retention period expires. Storage capacity is not immediately reclaimed following deletion.</p>
-</div>
-</div>
+<p>Monthly snapshots are retained for at least 3 months, providing a three-month recovery window for data captured in those snapshots. Daily and weekly snapshots provide more frequent recovery points for recent changes, while monthly snapshots allow you to recover older data.</p>
+<p>The <a href="../../tools/scistor/snapshots-data-recovery.html">Data Recovery page</a> explains how you can restore data from the snapshots yourself.</p>
 </section>
 <section id="failover-system" class="level3">
 <h3 class="anchored" data-anchor-id="failover-system">Failover System</h3>
@@ -345,7 +345,10 @@ Note
 </section>
 <section id="project-folder-structure" class="level2">
 <h2 class="anchored" data-anchor-id="project-folder-structure">Project Folder Structure</h2>
-<p>Access control in SciStor is organised across two levels.</p>
+<p>SciStor supports regular project folders and project folders for lab equipment.</p>
+<section id="regular-project-folders" class="level3">
+<h3 class="anchored" data-anchor-id="regular-project-folders">Regular Project Folders</h3>
+<p>Access control for regular project folders is organised across two levels.</p>
 <p><strong>Level 0 — Main Folder</strong> is automatically provisioned for all users with read-only permissions. This ensures that all team members can locate and navigate to the Project Folder.</p>
 <p><strong>Level 1 — Subfolders</strong> allow granular, per-folder access control. Each subfolder may be assigned one of the following permission levels:</p>
 <table class="caption-top table">
@@ -366,15 +369,40 @@ Note
 </tr>
 </tbody>
 </table>
-<section id="example-structure" class="level3">
-<h3 class="anchored" data-anchor-id="example-structure">Example Structure</h3>
+<section id="example-structure" class="level4">
+<h4 class="anchored" data-anchor-id="example-structure">Example Structure</h4>
 <pre><code>/BETA-CS-PROJECT1/        [RW: Root;   R: vunet1, ..., vunetN]
 ├── raw_data/             [RW: vunet1, vunet2;   R: vunet3, ..., vunetN]
 ├── processed_data/       [RW: vunet1, ..., vunetN;   R: —]
 ├── analysis/             [RW: vunet1, ..., vunetN;   R: —]
 └── results/              [RW: vunet1, ..., vunetN;   R: —]</code></pre>
+</section>
+</section>
+<section id="lab-equipment-project-folders" class="level3">
+<h3 class="anchored" data-anchor-id="lab-equipment-project-folders">Lab Equipment Project Folders</h3>
+<p>When requesting a project folder for lab equipment, enter the names of the lab instruments. Each instrument gets its own folder containing three standard subfolders: <code>Raw_data</code>, <code>Processed_data</code>, and <code>Upload</code>.</p>
+<p>Access control is organised across three levels:</p>
+<ul>
+<li><strong>Level 0 — Main Folder:</strong> read-only access for authorised users to navigate to the instrument folders.</li>
+<li><strong>Level 1 — Instrument Folders:</strong> read-only access for authorised users to navigate to each instrument’s subfolders.</li>
+<li><strong>Level 2 — Data Subfolders:</strong> separate read-only (R) and read-write (RW) permissions can be assigned for each instrument’s <code>Raw_data</code>, <code>Processed_data</code>, and <code>Upload</code> folders.</li>
+</ul>
+<p>The project owner and administrators automatically receive read-only access to the main folder and instrument folders, and read-write access to all three data subfolders for each instrument.</p>
+<section id="example-lab-structure" class="level4">
+<h4 class="anchored" data-anchor-id="example-lab-structure">Example Lab Structure</h4>
+<pre class="text"><code>/BETA-CS-LAB1/            [R]
+├── microscope/          [R]
+│   ├── Raw_data/        [R or RW per user]
+│   ├── Processed_data/  [R or RW per user]
+│   └── Upload/          [R or RW per user]
+└── spectrometer/        [R]
+    ├── Raw_data/        [R or RW per user]
+    ├── Processed_data/  [R or RW per user]
+    └── Upload/          [R or RW per user]</code></pre>
+<p>The instrument names above are examples; the three subfolder names are standard for every instrument.</p>
 
 
+</section>
 </section>
 </section>
 
