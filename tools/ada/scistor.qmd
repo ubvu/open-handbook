@@ -1,0 +1,36 @@
+---
+title: "SciStor Storage on ADA"
+---
+
+Your ADA guest account has **200 gibibytes (GiB)** of storage in its home directory on [SciStor](../scistor/index.qmd). Files, software environments, and results stored in this directory all count towards this quota.
+
+## Check Your Home Directory Quota
+
+After [logging in to ADA](login.qmd), run:
+
+```bash
+/ada-software/my_quota
+```
+
+The command shows your home directory's storage limit, used space, available space, and usage percentage. For example:
+
+```text
+[abc123@login01 ~]$ /ada-software/my_quota
+╭────────────────────────────────────────────────────────────────╮
+│ Directory: /scistor/guest/abc123                               │
+├─────────────┬────────┬───────┬────────┬────────────────────────┤
+│ NAME        │ SIZE   │ USED  │ AVAIL  │ USE%                   │
+├─────────────┼────────┼───────┼────────┼────────────────────────┤
+│ Home Folder │ 200.0G │ 23.0M │ 200.0G │ [               ] 0.0% │
+╰─────────────┴────────┴───────┴────────┴────────────────────────╯
+```
+
+Here, `abc123` is an example username. Your output will show your own username and current storage usage.
+
+## Request More Storage
+
+If you need more than the 200 GiB available in your guest home directory, you can apply for a SciStor project folder. See [SciStor costs and getting access](../scistor/cost_access.qmd#requesting-a-new-project-folder-share) for the application process and requirements.
+
+## Check Your Project Folders' Usage
+
+If you already have a SciStor project folder, you can check its storage usage on the SciStor reporting site. The [SciStor reporting site guide](../scistor/reporting-site.qmd) explains how to access it, switch between project folders, and download usage reports.
