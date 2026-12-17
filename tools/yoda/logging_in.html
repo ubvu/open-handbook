@@ -77,7 +77,14 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
-<script defer="" src="https://umami.labs.vu.nl/script.js" data-website-id="d8c5a441-b2ab-4d33-ba3a-6647fd821974"></script>
+<script>
+  function umamiFilter(type, payload) {
+    if (navigator.webdriver) return false;
+    if (/bot|crawl|spider|headless|lighthouse|preview/i.test(navigator.userAgent)) return false;
+    return payload;
+  }
+</script>
+<script defer="" src="https://umami.labs.vu.nl/script.js" data-website-id="d8c5a441-b2ab-4d33-ba3a-6647fd821974" data-domains="rdm.vu.nl" data-before-send="umamiFilter"></script>
 
 
 </head>
