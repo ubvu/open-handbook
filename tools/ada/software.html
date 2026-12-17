@@ -890,7 +890,7 @@ module load HDF5/1.14.5-gompi-2024a</code></pre>
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/ubvu\.github\.io\/open-handbook");
+        var filterRegex = new RegExp("https:\/\/rdm\.vu\.nl");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
