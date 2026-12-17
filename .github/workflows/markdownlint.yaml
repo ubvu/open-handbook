@@ -1,10 +1,18 @@
 name: MarkdownLint for QMD files
 
+# Lints the .qmd files changed in a PR. This runs with a read-only token
+# (always the case for PRs from forks), so it cannot comment on the PR itself:
+# it uploads the report as an artifact and markdownlint-comment.yaml posts it.
+
 on:
   pull_request:
     paths:
       - 'topics/**/*.qmd'
-      - 'pathway/**/*.qmd'
+      - 'guides/**/*.qmd'
+      - 'tools/**/*.qmd'
+
+permissions:
+  contents: read
 
 jobs:
   markdownlint:
@@ -13,23 +21,60 @@ jobs:
       - name: Checkout code
         uses: actions/checkout@v7
 
+      - name: Get changed .qmd files
+        id: changed-files
+        uses: tj-actions/changed-files@v47
+        with:
+          files: |
+            topics/**/*.qmd
+            guides/**/*.qmd
+            tools/**/*.qmd
+
       - name: Set up Node.js
+        if: steps.changed-files.outputs.any_changed == 'true'
         uses: actions/setup-node@v5
         with:
           node-version: '24' # Specify the Node.js version you prefer
 
       - name: Install markdownlint-cli
+        if: steps.changed-files.outputs.any_changed == 'true'
         run: npm install -g markdownlint-cli
 
-      - name: Run markdownlint with fix on .qmd files
-        run: markdownlint '**/{topics,pathway}/**/*.qmd' --fix
-
-      - name: Commit changes if any fixes were made
-        run: |
-          git config --global user.name 'github-actions'
-          git config --global user.email 'github-actions@github.com'
-          git add .
-          git commit -m "Apply markdownlint fixes" || echo "No changes to commit"
+      - name: Run markdownlint on changed .qmd files
+        id: lint
+        if: steps.changed-files.outputs.any_changed == 'true'
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          CHANGED_FILES: ${{ steps.changed-files.outputs.all_changed_files }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          CONFIG_URL: ${{ github.server_url }}/${{ github.repository }}/blob/main/.markdownlint.json
+        run: |
+          mkdir -p report
+          echo "$PR_NUMBER" > report/pr-number
+          if markdownlint $CHANGED_FILES 2> report/errors.txt; then
+            echo passed > report/status
+            echo "markdownlint found no errors in the changed files." > report/comment.md
+          else
+            echo failed > report/status
+            {
+              echo "### markdownlint found errors in the changed files"
+              echo
+              echo "Line numbers refer to the files in this PR. See [.markdownlint.json]($CONFIG_URL) for the configuration."
+              echo
+              echo '```text'
+              cat report/errors.txt
+              echo '```'
+            } > report/comment.md
+          fi
+          cat report/errors.txt
 
+      - name: Upload report
+        if: steps.lint.outcome == 'success'
+        uses: actions/upload-artifact@v7
+        with:
+          name: markdownlint-report
+          path: report/
+          retention-days: 5
+
+      - name: Fail if markdownlint found errors
+        if: steps.lint.outcome == 'success'
+        run: test "$(cat report/status)" = passed
