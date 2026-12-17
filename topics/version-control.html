@@ -157,7 +157,10 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#git" id="toc-git" class="nav-link active" data-scroll-target="#git">Git</a></li>
+  <li><a href="#git" id="toc-git" class="nav-link active" data-scroll-target="#git">Git</a>
+  <ul class="collapse">
+  <li><a href="#git-platforms" id="toc-git-platforms" class="nav-link" data-scroll-target="#git-platforms">Git platforms</a></li>
+  </ul></li>
   <li><a href="#learning-more" id="toc-learning-more" class="nav-link" data-scroll-target="#learning-more">Learning more</a></li>
   </ul>
 <div class="toc-actions"><ul><li><a href="https://github.com/ubvu/open-handbook/edit/main/topics/version-control.qmd" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li><li><a href="https://github.com/ubvu/open-handbook/issues/new/choose" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></nav>
@@ -196,17 +199,17 @@ ul.task-list li input[type="checkbox"] {
 </ul>
 <p>You can find a more in-depth explanation of version control, with more examples, on <a href="https://swcarpentry.github.io/git-novice/01-basics.html" target="_blank">the lesson page of The Carpentries</a>.</p>
 <p>Version control using version control software is mostly applied in the process of writing software. When you write <a href="../topics/research-software.html">research software</a>, you want to keep track of what your software does, what changes you’ve made, and how these changes work. You also want to be able to return to a previous version if it turns out that one of the recent changes contained a mistake that means that the software no longer runs (correctly). Version control software allows you to do that. You could also use version control software for data or publication-writing, but it is not always as straightforward, for reasons explained below.</p>
-<section id="git" class="level3">
-<h3 class="anchored" data-anchor-id="git">Git</h3>
+<section id="git" class="level2">
+<h2 class="anchored" data-anchor-id="git">Git</h2>
 <p>Git is an example of the version control software that allows you to do the activities as described above. It is also the most-used version control software and therefore worthwhile to learn more about (for example, <a href="https://swcarpentry.github.io/git-novice/index.html" target="_blank">in this lesson from the Carpentries</a>). With Git, you can create new versions of files by creating a ‘commit’. You can also go back in time to look at previous versions of files, and even reverse commits if necessary.</p>
 <p>However, Git only works well for plain text files. These are files that end in extensions such as .txt, .md, .csv, .py, .R (there are more examples). It does not work well for other file types, such as .docx, .pdf or .xlsx. This is one of the reasons that Git is not commonly used for writing research publications: many researchers still use a text processor, such as Microsoft Word, for writing publications. Research data may also be saved in a file format for which Git does not work well.</p>
-<section id="git-platforms" class="level4">
-<h4 class="anchored" data-anchor-id="git-platforms">Git platforms</h4>
+<section id="git-platforms" class="level3">
+<h3 class="anchored" data-anchor-id="git-platforms">Git platforms</h3>
 <p>When Git is run on an online platform, it can also be used to work remotely and to collaborate on files (and versions). Examples of such platforms are <a href="../topics/rdm-tools.html#gitlab">GitLab</a>, GitHub and Bitbucket. This handbook, for example, is run on GitHub. There, editors and contributors can propose changes and keep building on each other’s work in a transparent and flexible manner. They can also go back to a previous version if something went wrong. Git platforms also usually include a way to resolve conflicts for files, which occur if two or more authors edited the same line of the same file simultaneously.</p>
 </section>
 </section>
-<section id="learning-more" class="level3">
-<h3 class="anchored" data-anchor-id="learning-more">Learning more</h3>
+<section id="learning-more" class="level2">
+<h2 class="anchored" data-anchor-id="learning-more">Learning more</h2>
 <p>There are many online resources that can help you to get started, or practise with version control:</p>
 <ul>
 <li>Already referenced earlier on this page, the <a href="https://swcarpentry.github.io/git-novice/index.html" target="_blank">Carpentries lesson for Version control with Git</a> is a very good first introduction to working locally and remotely with Git.</li>
