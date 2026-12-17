@@ -1,0 +1,73 @@
+---
+title: Writing text in Markdown
+---
+
+The book is created using Markdown - you can get familiarised with [the basic syntax on the Markdown website](https://www.markdownguide.org/basic-syntax). The getting started quick items are:
+
+``` md
+# Heading level 1
+## Heading level 2
+### Heading level 3
+
+You simply write text as you are used to. To make something *italic*, **bold**, or ***bold and italic***.
+
+> this is how you add quotes
+
+- or lists
+- that can go on
+- and on
+```
+
+If you want to add code, use references, create links, or footnotes - it is all possible. We will expand examples here based on your needs, so if you need help, [let us know by reporting an issue]({{< var issue-url >}})!
+
+### Adding relative links
+
+Often, you will want to link to other pages or sections in the {{< var title >}}. Instead of going to the website, and pasting the link from there (for example, `https://ubvu.github.io/open-handbook/contributing/index.html`), you can add what is called "relative links."
+
+Relative links require three concepts:
+
+-   Working directory: The folder in which the file you are editing is located
+-   `./` = indicates the current folder
+-   `../` = indicates the folder one level up, also called the parent directory.
+
+The folder that holds everything else, and thus has no parent directory, is called the 'root directory'.
+
+::: callout-note
+Relative links link to the `.qmd` files, never to the `.html` pages. These only exist when the pages are rendered!
+:::
+
+If we wanted to link to a topic, we would use `../topics/example-topic.qmd`. This would create a relative link to a parent directory, then into the topics folder, and then to the example file.
+
+If we were editing a topic, and we wanted to link out to a guide, we would need to use `../guides/example-guide.qmd`. This because we would be in the topic folder for that file, and need to navigate one level up (`../`) and then down into the guides folder. For topic to topic references, we do the same (`../topics/example-topic.qmd`). This ensures that the links work also when a topic is embedded into a guide directly.
+
+A good practice to avoid confusion, especially in tools pages that can contain several nested folders, could be to use absolute rather than relative links. You start an absolute link with a slash `/`, which refers to the root directory. The rest of the path follows after that. So, for example: `/tools/tool-a/example-tool.qmd` goes into the root directory, then into the tools directory, then into the folder that holds the information about Tool A and then to the example file.
+
+
+### Section links
+
+Whenever we link to a specific guide or topic, you can also link to a specific section. This helps you point readers to what you want them to read, and helps them find the information they need.
+
+The easiest way to find these section links is to navigate to the relevant page, and click on the link icon next to the heading. This will cause your URL to change.
+
+![Screenshot indicating the link icon next to a heading, and the updated URL as a result](/public/CleanShot%202024-09-28%20at%2015.17.42.png)
+
+You add the `#adding-a-guide` (as applicable in your case) to the end of your relative link, and you will have created a relative section link! :blush:
+
+If the section is on the same page, you can drop the relative link altogether and keep only the part after the `#` (for example, `#adding-a-guide`).
+
+
+## Adding images
+
+In markdown, you can easily add images and alt text at the same time. We require alt text on all images, and if you are contributing an image, you can best describe its value in the text.
+
+You add images by using:
+
+``` markdown
+![Alt text](URL)
+```
+
+If you want the image to be hosted in the Research Support Handbook, use the following steps:
+
+1.  Add the image you want to the `public/` folder
+2.  Mark the exact filename
+3.  Use `../public/<filename>` as the URL for the image (for example `../public/image.png`), or the absolute link `/public/<filename>`.
