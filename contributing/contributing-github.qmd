@@ -1,0 +1,213 @@
+---
+title: Contributing via GitHub
+toc: true
+toc-depth: 4
+toc-expand: 4
+---
+
+## Contributing via GitHub {#contributing-via-github}
+
+::: callout-note
+For the next steps you need a GitHub account to contribute. You can [create one directly on GitHub](https://github.com/signup).
+:::
+
+### Suggesting edits
+
+The easiest and quickest way to contribute to the book is make suggested edits. On each page you will find a button reading "Edit this page" (usually on the right).
+
+![Screenshot of a handbook topic, with a red box on the right hand side of the page indicating where to find the "Edit this page" button](/public/Screenshot%202023-12-19%20at%2010.41.49.png)
+
+When you click that, you will immediately be taken to GitHub to edit the text of that specific page. You may be prompted to [create a fork (forking)](#forking) in case these are your first edits.
+
+![Screenshot of the GitHub file editor, with some changes made and the "Commit changes" button active](/public/Screenshot%202023-12-19%20at%2010.45.42.png)
+
+Once you made your edits, you are ready to commit (save) your changes and [submit your pull request](#submit-a-pull-request), requesting those changes to be included in the handbook.
+
+### Adding a topic
+
+To add a new topic, you need to create a new file ending in `.qmd` in the `topics` folder (e.g., `topics/example.qmd`). You can do this by visiting the [handbook page on GitHub]({{< var repo-url >}}) and clicking `Add file -> New file`.
+
+![Screenshot of GitHub highlighting where to find the "New file" button](/public/Screenshot%202023-12-19%20at%2010.54.20.png)
+
+When you click this button you may be asked to [fork](#forking) the repository. This is not a problem so go ahead!
+
+The topic itself needs to be [written in Markdown](#writing-text). Every topic must be a noun/noun phrase and contain the title as such:
+
+``` yaml
+---
+title: Example topic
+---
+```
+
+Section headings are second level headings (e.g., `## Section`). You can add all needed information as you want, but please mind that topics are supposed to short and self-contained for readers of the {{< var title >}}.
+
+After that, you are ready to [submit your pull request](#submit-a-pull-request)! The reviewers will help you place the topic in the right place of the book.
+
+### Adding a guide
+
+To add a new guide, you need to create a new file ending in `.qmd` in the `guides` folder (e.g., `guides/example.qmd`). You can do this by visiting the [handbook page on GitHub]({{< var repo-url >}}) and clicking `Add file -> New file`.
+
+![Screenshot of GitHub highlighting where to find the "New file" button](public/Screenshot%202023-12-19%20at%2010.54.20.png)
+
+When you click this button you may be asked to [fork](#forking) the repository. This is not a problem so go ahead!
+
+Every guide title must reflect the question the guide answers. Add the title by adding the following information at the top of your document:
+
+``` yaml
+---
+title: How do I create a guide?
+---
+```
+
+
+You can re-use topics literally in your guides. For each topic you want to include, you can either mention so on a line surrounded by whitespaces:
+
+``` markdown
+INSERT TOPIC: DATA MANAGEMENT PLAN
+```
+
+This will tell the editorial team to include that topic there. Please be specific in naming the topic. You can also directly include the topic yourself directly using the following code:
+
+```` markdown
+
+## Topic name
+
+    ```{.include shift-heading-level-by=2}
+    ../topics/replace-with-filename.qmd
+    ```
+````
+
+You need to count the heading level in your guide to identify your shift number. In this case, there are two `##` so we shift by two. You can verify the filename directly, but it should correspond to each word separated by a minus sign (for example, `data-management-plan.qmd`).
+
+After that, you are ready to [submit your pull request](#submit-a-pull-request)!
+
+### Adding a tool
+Tool descriptions always consist of multiple pages. To add a new tool it is best to work locally, for example in [VScode](#using-vs-code-to-contribute).
+
+If a new tool needs to be added do the following (using SPSS as an example):
+
+#### Copy template
+- Copy the folder `/tools/_template` to `/tools/spss`. Always use lowercase for folder and file names.
+
+#### Set the left sidebar
+- Edit the `/tools/spss/_sidebar.yml` file and rename `dummy` to `spss` (or `SPSS` in titles). Do not forget the `id`, which should be unique for the tool.
+
+```yaml
+website:
+  sidebar:
+    - id: sb-spss 
+      collapse-level: 4
+      contents:
+      # Title that shows up at the top of the sidebar
+        - section: SPSS
+          href: tools/spss/index.qmd
+          contents:
+          - href: tools/spss/index.qmd # Mandatory, start page 
+            text: What is SPSS?
+          # Always use paths relative to the root of the site.
+          - tools/spss/cost_access.qmd # Mandatory
+          - tools/spss/contact_support.qmd # Mandatoty
+          - tools/spss/quick_start.qmd # Mandatory
+          - tools/spss/faq.qmd # Optional, delete if not necessary
+          - tools/spss/known-issues.qmd # Optional, delete if not necessary
+          - section: Documentation # Optional, delete section + contents if there are none
+            contents: # Add additional documentation pages here. Subsections are possible
+            - tools/spss/some-how-to.qmd 
+```
+
+- Add a reference to this sidebar in `/_quarto.yml` in the `metadata-files` section (keep this in alphabetical order for clarity):
+
+```yaml
+...
+metadata-files:
+  ...
+  - tools/snellius/_sidebar.yml
+  - tools/spss/_sidebar.yml
+  - tools/vucomputehub/_sidebar.yml
+  - tools/yoda/_sidebar.yml
+```
+
+#### Add the tool to the Tools overview page
+- Copy a logo image to the `/public` folder (use Google image search to find one). Preferred format is svg. 
+- Edit the metadata section in `/tools/spss/index.qmd`. Set the application name as `title`, the path to the logo image and one or more appropriate categories:
+
+```yaml
+---
+title: SPSS # Add link to this page to ./tools.qmd title must be the tool name
+categories: [Statistics] # categories appropriate to this tool
+image: '/public/spss-logo.svg' # Make sure to add a logo
+---
+
+## What is it?
+
+## What can it be used for?
+```
+
+- Edit the metadata section of `/tools.qmd`, add `/tools/spss/index.qmd` to the `listing` `contents` to make the tool visible on the tools page:
+
+```yaml
+---
+title: Tools
+listing:
+  id: tools
+  template: ./_templates/accordion-logo.ejs.md
+  contents:
+...
+    - tools/snellius/index.qmd
+    - tools/spss/index.qmd
+    - tools/vucomputehub/index.qmd
+    - tools/yoda/index.qmd
+...
+---
+
+...
+```
+
+#### Edit the pages
+- Make sure to edit at least the `index.qmd` (What is?), `cost_access.qmd`, `contact_support.qmd` and `quick_start.qmd` files. 
+- Delete unused files from the tool folder and the `_sidebar.yml`.
+- You can also add extra pages as needed. Make sure to add them to the `_sidebar.yml` file under the `Documentation` section. If you need extra subsections under `Documentation` you can add them to `_sidebar.yml` as needed. 
+
+After that, you are ready to [submit your pull request](#submit-a-pull-request)!
+
+### Editing multiple files
+
+There are situations in which you need to edit multiple files. If you carry out all edits in separate [pull requests](#submit-a-pull-request), this may be a long and repetitive task. Instead, you can change multiple files at once in a single pull request.
+
+::: callout-note
+In case you want to edit multiple files in one go, here's a video to help you along the way!
+
+![Video describing the steps to use the GitHub editor to edit multiple files](./CleanShot%202025-06-13%20at%2014.30.36(2).mp4)
+:::
+
+### Submit a pull request {#submit-a-pull-request}
+
+Once you have made suggested changes, a pull request is the way for you to ask for your changes to be incorporated into the {{< var title >}}. The handbook editors will review what you wrote, ask some questions, and accept or decline your contributions.
+
+We recommend keeping your suggested changes small or limited in scope, and explaining why you are suggesting these changes. It is more likely your changes are included when you are fixing a typo or adding a paragraph, and less likely if you are revising the entire handbook. It is also more likely they are included if you explain why you are suggesting the changes, rather than dropping by and making edits without any context.
+
+If you are adding a **new** topic or guide, it is definitely recommended to [open an issue first]({{< var issue-url >}}) to see whether there is a need for it (and maybe you'll find collaborators!).
+
+During the review process you may be asked to update your changes, or revisions may be added by the people maintaining the handbook. It is helpful if you keep an eye on your GitHub account to ensure timely responses to help the process along. By contributing, you become part of the process :blush:. Once you have submitted the contribution, the editors will decide how to add your contribution to the handbook. Take a look at the [Editor's guide](/editors-guide.qmd) to learn more about what criteria they consider.
+
+### Writing text
+
+```{.include shift-heading-level-by=3}
+./_writing-markdown.qmd
+```
+
+### More information about GitHub
+
+We use [GitHub](https://github.com) to create this website automatically, and to manage all the incoming updates. You do not need to know how it works entirely, but we want to help you understand some things so you are not confused.
+
+#### Repository
+
+A repository on GitHub is like a folder on your computer. This can be many things, depending on what files it contains.
+
+When we mention a repository here, we mean that we want you to look at a specific folder. The [repository for this website for example can be found on GitHub directly]({{< var repo-url >}}). You will always be contributing to a repository, in order to contribute to the handbook.
+
+#### Forking {#forking}
+
+A repository is owned by one or multiple people on GitHub. If you are not one of them, you can create a copy of the repository (folder) to make your edits in. This act of creating a copy is called "forking."
+
+When you create a copy, you do not have to worry about accidentally removing or destroying the handbook. Your changes are not reflected in the website until you [submit a pull request](#submit-a-pull-request).
