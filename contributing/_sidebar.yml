@@ -1,0 +1,14 @@
+website:
+  sidebar:
+    - id: sb-contributing
+      collapse-level: 4
+      contents:
+        - section: Contributing
+          href: contributing/index.qmd
+          contents:
+          - href: contributing/index.qmd
+            text: Contributing
+          - contributing/contributing-portal.qmd
+          - contributing/contributing-github.qmd
+          - contributing/vs-code.qmd
+          - contributing/command-line.qmd
