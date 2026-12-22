@@ -1,0 +1,29 @@
+---
+title: "Confidentiality risk High"
+filter:
+  confidentiality: ["h-commercial", "h-personal", "h-nda"]
+  integrity: ["none"]
+  availability: ["none"]
+---
+
+Mandatory actions, focussed on sensitivity of the data.
+
+<!--more-->
+
+**Instructions on next steps**
+
+Focus should be on finding a secure solution matching the sensitivity of the data. But also to have a meeting with the Privacy Champion and Faculty Data Steward on what non-technical steps can be taken within the research project to ensure safe handling of data.
+
+**Finding storage**
+
+Storage options can be found using [the Storage Finder](/guides/storage-finder.qmd).
+
+Select "High" at Data Classification (Confidentiality).
+
+Because of the level of risks identified it is needed to do a full CIA Classification (Dutch: BIV classificatie). For bigger research projects or projects with high public profile, it's also mandatory..
+
+Please contact the [Security Team](https://vu.nl/en/employee/privacy-and-information-security/security-privacy) for requesting a CIA/BIV classification.
+
+A DPIA (Data Protection Impact Assessment) may be legally required when personal data is invovled. Please contact with your [Privacy Champion](https://vu.nl/en/employee/privacy-and-information-security/privacy-champions-information).
+
+Use feedback from all steps above to fill the DMP. You can use [DMPOnline](https://dmponline.vu.nl/?perform_check=false) for this ([introduction](https://vu.nl/en/employee/university-library/data-management-plan-tool))

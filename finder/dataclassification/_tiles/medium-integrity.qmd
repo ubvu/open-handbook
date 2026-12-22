@@ -1,0 +1,47 @@
+---
+title: "Confidentiality risk Medium, risk on Integrity"
+filter:
+  confidentiality: ["m-advanced", "m-personal"]
+  integrity: ["multiple-editors", "research-impact", "participant-impact"]
+  availability: ["none"]
+---
+
+Some mandatory actions are required.
+
+<!--more-->
+
+**Instructions on further steps**
+
+**Additional questions on Integrity**
+
+First some additional questions on the exact level of risk regarding Integrity, this helps finding the right (storage) solution(s) for you research project.
+
+Check the three questions below. The highest level found is used as the overall level of risk for Integrity.
+
+- *Specify multiple people with access to the data*
+    - Multiple users in project and within VU with read access: Medium
+    - Multiple users outside project or outside VU with read access: High
+    - User or users outside project with edit access: High
+- *Specify impact on research if data is corrupted after collection (and collection can not be done again):*
+    - Minimal to none (only ego's hurt): Low
+    - Moderate (financial impact, delay in publication): Medium
+    - Severe: High
+- *Specify impact on research participants if data is corrupted after collection*:
+    - Data not publicly available and/or data not needed for follow up actions: Medium
+    - Otherwise: High
+
+**Full classification**
+
+Some of the data is sensitive/confidential and there are Integrity risks. It is required to do a full CIA classification (Dutch: BIV classificatie) in order to assess the details of the risks involved. Please contact the [Security and Privacy Team](https://vu.nl/en/employee/privacy-and-information-security/security-privacy) for requesting a CIA/BIV classification.
+
+**Select storage option**
+
+If Integrity is critical (items with "High") a solution providing proper access management, monitoring and logging should be selected. Solutions suitable for Data Classification (Confidentiality) High include those items.
+
+If no personal data is involved, you can select a storage option using the [Storage Finder](/guides/storage-finder.qmd). Select "M" at Data Classification - Confidentiality.
+
+A DPIA (Data Protection Impact Assessment) may be legally required when personal data is involved. Please contact with your [Privacy Champion](https://vu.nl/en/employee/privacy-and-information-security/privacy-champions-information).
+
+Use feedback from all steps above to fill the DMP.
+
+You can use [DMPOnline](https://dmponline.vu.nl/?perform_check=false) for this ([introduction](https://vu.nl/en/employee/university-library/data-management-plan-tool))

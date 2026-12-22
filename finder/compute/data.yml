@@ -1,0 +1,53 @@
+filter:
+  - type:
+    - title: "Type of platform"
+    - options:
+      - pc: "Laptop or Desktop"
+      - vd: "Virtual Desktop"
+      - vs: "Virtual Server"
+      - hpc: "High Performance Computing"
+      - other: "other"
+    - type: single
+  - software:
+    - title: "Software"
+    - options:
+      - d: "Desktop tools"
+      - g: "GUI tools (web interface)"
+      - cli: "Command-line tools and scripting"
+      - i: "Install your own software"
+      - h: "Host server software (e.g. websites)"
+      - w: "Windows software"
+      - c: "Containers"
+    - type: multi
+  - hardware:
+    - title: "Hardware"
+    - options:
+      - g: "GPU available (e.g. for AI workloads)"
+      - s: "Scalable"
+      - data: "Large datasets (> 1TB)"
+    - type: multi
+  - scistor:
+    - title: "Connected to SciStor"
+    - options:
+      - y: "yes"
+      - n: "no"
+    - type: single
+  - resources:
+    - title: "Available resources"
+    - options: 
+      - l: "low"
+      - m: "medium"
+      - h: "high"
+      - v: "very high"
+    - type: single
+  - classification:
+    - title: "Suitable for sensitive data?"
+    - options:
+      - y: "yes"
+      - n: "no"
+    - type: single
+
+
+
+# Tiles in display order; each one is _tiles/<name>.qmd.
+tiles: [pc, scicloud, researchcloud, ada, snellius, avd, computehub]

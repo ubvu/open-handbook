@@ -1,0 +1,18 @@
+---
+title: Azure Virtual Desktop
+filter:
+  type: ["vd"]
+  software: ["d", "g", "cli", "w"]
+  hardware: []
+  scistor: ["y"]
+  resources: ["l"]
+  classification: ["n", "y"]
+---
+
+An [Azure Virtual Desktop](https://services.vu.nl/esc?id=kb_article&sysparm_article=KB0011861&table=kb_knowledge) for research can be provided by IT, it is a virtual Windows PC running in the [Microsoft Azure](https://azure.microsoft.com/en-us) cloud environment.
+
+<!--more-->
+
+Only a limited amount of applications are installed and the machine will be automatically shut down outside of working hours.
+
+At the moment the VU Azure environment does not permit deploying virtual servers for research. You can of course pay for direct access to Azure, Amazon Web Services (AWA) or another cloud provider, but IT can offer no support. Make sure to discuss with a [Privacy Champion](/topics/gdpr.qmd#support-in-your-faculty-privacy-champions) whether such an environment is suitable for sensitive data.

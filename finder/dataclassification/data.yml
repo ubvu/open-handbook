@@ -1,0 +1,33 @@
+filter:
+  - confidentiality:
+    - title: "Confidentiality"
+    - options:
+      - vh-personal: "Very sensitive and directly identifiable personal data (VH)"
+      - h-personal: "Sensitive and directly identifiable personal data (H)"
+      - h-commercial: "Commercially or politically sensitive data (H)"
+      - h-nda: "Data under protection of a Non-disclosure agreement (H)"
+      - m-personal: "Only indirectly identifiable personal data (M)"
+      - m-advanced: "Advanced research data (M)"
+      - low: "None of the above (Normal / Low)"
+    - type: single
+  - integrity:
+    - title: "Integrity"
+    - options:
+      - multiple-editors: "Multiple people with edit access to the data"
+      - research-impact: "Severe impact on research if data is corrupted after collection"
+      - participant-impact: "Negative impact on research participants if data is corrupted after collection"
+      - none: "None of the above"
+    - type: multi
+  - availability:
+    - title: "Availability"
+    - options:
+      - always-on: "Data needs 24/7 access"
+      - downtime-harm: "Harm to project if data unavailable for longer period"
+      - loss-stops-project: "Data loss would stop project"
+      - long-term: "Data needs to be available longer than 10 years"
+      - none: "None of the above"
+    - type: multi
+
+
+# Tiles in display order; each one is _tiles/<name>.qmd.
+tiles: [low, low-integrity, low-availability, low-integrity-availability, medium, medium-integrity, medium-availability, medium-integrity-availability, high, high-integrity, high-availability, high-integrity-availability, very-high]

@@ -1,0 +1,35 @@
+---
+title: Snellius HPC
+filter:
+  type: ["hpc"]
+  software: ["g", "cli", "i", "c"]
+  hardware: ["g", "s", "data"]
+  scistor: ["n"]
+  resources: ["l", "m", "h", "v"]
+  classification: ["n"]
+---
+
+> Typical tasks: Data Transformation, Data Analysis.
+
+[Snellius](/tools/snellius/index.qmd) is the Dutch National supercomputer hosted at SURF. 
+
+<!--more-->
+
+The VU has a contract with SURF, so all researchers can [request access to Snellius](/tools/snellius/cost_access.qmd). There are no direct costs for researchers, but the total amount of SBUs ("credits") you can claim is limited. To use your data on Snellius you need to copy it there first. Snellius has more GPU resources available than ADA.
+
+::: {.table header-rows=0}
+|  |  | 
+| ---: | :--- |
+| **Costs** | No direct costs to researchers. |
+| **Performance and scalability** | The system has a peak performance of 14 petaflop/s, making it the most powerful high-performance computing system in the Netherlands. | 
+| **GPU** | NVIDIA A100 and H100 [GPUs](https://servicedesk.surf.nl/wiki/spaces/WIKI/pages/30660208/Snellius+hardware#Snelliushardware-GPU) are available |
+| **Destop and GUI applications** | The main way to work with HPC is via scipting with Python, R, Julia, etc. Some applications with a web interface are available via [Open OnDemand](https://servicedesk.surf.nl/wiki/spaces/WIKI/pages/101089402/Web-based+access+to+Snellius+Open+OnDemand). |
+| **Hosting web or other server applications** | - |
+| **Availability** | 24/7 - Jobs are placed in a queue and run when resources are available. |
+| **Installing software** | A lot of software modules come pre-installed. You can run containers for bespoke software stacks. [More information](https://servicedesk.surf.nl/wiki/spaces/WIKI/pages/30660251/Apptainer+formerly+Singularity) | 
+| **Skills Needed** | Coding, and some Linux Command-line skills. [Courses are available](/tools/ada/hpc-training.qmd) to get started. |
+| **Location** | SURF Amsterdam (NL) |
+| **Storage** | (Storage overview)[https://servicedesk.surf.nl/wiki/spaces/WIKI/pages/347308485/File+system+overview]. Tools are installed to be able to transfer data from Yoda, Research Drive and SciStor. |
+| **Data classification** | Low, Snellius is not suitable for working with sensitive data.  |
+| **Requesting access** | Via a [form on the SURF Service Portal](/tools/snellius/cost_access.qmd#how-to-request-access) | 
+:::

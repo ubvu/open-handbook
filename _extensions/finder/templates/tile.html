@@ -1,0 +1,24 @@
+<div class="finder-tile card g-col-12 g-col-md-6$if(it.details)$ finder-clickable$endif$" data-filter="$it.filter$"$if(it.details)$ data-modal="#finder-tile-$it.id$"$endif$>
+  <div class="card-body">
+$if(it.title)$
+    <h3 class="card-title">$it.title$</h3>
+$endif$
+    $it.intro$
+$if(it.details)$
+    <button type="button" class="finder-description btn btn-link p-0" data-bs-toggle="modal" data-bs-target="#finder-tile-$it.id$">Read more</button>
+    <div class="finder-modal modal fade" id="finder-tile-$it.id$" tabindex="-1" aria-labelledby="finder-tile-$it.id$-title" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable modal-lg">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h2 class="modal-title fs-5" id="finder-tile-$it.id$-title">$if(it.title)$$it.title$$else$More information$endif$</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            $it.details$
+          </div>
+        </div>
+      </div>
+    </div>
+$endif$
+  </div>
+</div>
